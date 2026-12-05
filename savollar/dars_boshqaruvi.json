@@ -1,0 +1,2002 @@
+[
+ {
+  "savol": "Sinf boshqaruvi tushunchasi nimani anglatadi?",
+  "variantlar": [
+   "O‘quvchilarni faqat jazolashni",
+   "Ta’lim-tarbiya jarayonini maqsadli tashkil etish va muvofiqlashtirishni",
+   "Faqat dars jadvalini tuzishni",
+   "Faqat davomatni nazorat qilishni"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Samarali sinf boshqaruvining asosiy maqsadi qaysi?",
+  "variantlar": [
+   "O‘quvchilarni bir xil fikrlashga majburlash",
+   "O‘qituvchi nazoratini kuchaytirish",
+   "Ta’lim uchun xavfsiz, tartibli va qo‘llab-quvvatlovchi muhit yaratish",
+   "Faqat yuqori baho olish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Tizimli yondashuv sinfni qanday ko‘radi?",
+  "variantlar": [
+   "O‘zaro bog‘liq elementlardan tashkil topgan yaxlit tizim sifatida",
+   "Faqat alohida o‘quvchilar yig‘indisi sifatida",
+   "Faqat o‘quv xonasi sifatida",
+   "Faqat darsliklar majmui sifatida"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Gumanistik yondashuvning markazida nima turadi?",
+  "variantlar": [
+   "Qattiq intizom",
+   "Raqobat",
+   "Ma’muriy buyruq",
+   "O‘quvchi shaxsi, ehtiyoji va qadr-qimmati"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Demokratik sinf boshqaruvi nimaga tayanadi?",
+  "variantlar": [
+   "Bir tomonlama buyruqlarga",
+   "Hamkorlik va o‘zaro hurmatga",
+   "Jazolashga",
+   "O‘quvchi fikrini cheklashga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinf boshqaruvida refleksiya nima?",
+  "variantlar": [
+   "Darsni bekor qilish",
+   "Faqat baho qo‘yish",
+   "Faoliyatni tahlil qilish va takomillashtirish",
+   "O‘quvchilarni saralash"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Zamonaviy sinf boshqaruvida o‘qituvchining roli qanday?",
+  "variantlar": [
+   "Tashkilotchi, fasilitator va yo‘naltiruvchi",
+   "Faqat ma’lumot beruvchi",
+   "Faqat kuzatuvchi",
+   "Faqat nazoratchi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Sinf boshqaruvida profilaktik yondashuv nimani ko‘zlaydi?",
+  "variantlar": [
+   "Muammo yuz bergach jazo berishni",
+   "Faqat qoidalarni ko‘paytirishni",
+   "Nizolarni yashirishni",
+   "Muammolar yuzaga kelishining oldini olishni"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf boshqaruvining samaradorligi nimaga qarab baholanadi?",
+  "variantlar": [
+   "Faqat sinf jimligiga",
+   "Ta’lim natijalari, munosabatlar va muhit sifatiga",
+   "Faqat o‘qituvchi nutqiga",
+   "Faqat davomatga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qaysi holat zamonaviy sinf boshqaruviga mos?",
+  "variantlar": [
+   "Barcha o‘quvchilarga bir xil usulni majburlash",
+   "O‘quvchi tashabbusini cheklash",
+   "Individual farqlarni hisobga olib hamkorlikni rivojlantirish",
+   "Faqat jazoga tayanish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sinf boshqaruvi modelining vazifasi nima?",
+  "variantlar": [
+   "Boshqaruv faoliyatining tarkibi va usullarini belgilash",
+   "Faqat xona bezagini tanlash",
+   "Faqat dars vaqtini uzaytirish",
+   "O‘quvchilar sonini kamaytirish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Avtoritar boshqaruvga xos belgi qaysi?",
+  "variantlar": [
+   "Keng maslahatlashuv",
+   "O‘quvchi mustaqilligi",
+   "Qarorlarning asosan rahbar tomonidan qabul qilinishi",
+   "O‘zaro teng mas’uliyat"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Demokratik boshqaruv modelida qarorlar qanday qabul qilinadi?",
+  "variantlar": [
+   "Faqat o‘qituvchi tomonidan",
+   "Hamkorlik va maslahatlashuv asosida",
+   "Tasodifiy ravishda",
+   "Faqat ota-onalar tomonidan"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Liberal boshqaruvning ehtimoliy kamchiligi qaysi?",
+  "variantlar": [
+   "Ortiqcha qat’iy nazorat",
+   "O‘quvchi fikrining inkori",
+   "Tashabbusning butunlay yo‘qolishi",
+   "Nazorat va yo‘naltirish yetishmasligi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ilmiylik tamoyili nimani talab qiladi?",
+  "variantlar": [
+   "Qarorlarni dalil va pedagogik qonuniyatlarga asoslashni",
+   "Faqat an’anaga amal qilishni",
+   "Taxmin bilan ish ko‘rishni",
+   "Barcha muammoga bir xil yechimni"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Izchillik tamoyili nimani anglatadi?",
+  "variantlar": [
+   "Qoidalarni tez-tez almashtirishni",
+   "Faqat yakuniy natijani tekshirishni",
+   "Boshqaruv ishlarini mantiqiy ketma-ketlikda olib borishni",
+   "Rejasiz faoliyatni"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Raqamli texnologiyalarning sinf boshqaruvidagi foydasi qaysi?",
+  "variantlar": [
+   "Jonli muloqotni butunlay bekor qilish",
+   "Axborot almashinuvi va monitoringni yengillashtirish",
+   "Baholashni keraksiz qilish",
+   "Barcha o‘quvchini bir xil o‘qitish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Formativ baholashning vazifasi nima?",
+  "variantlar": [
+   "Faqat yakuniy reyting chiqarish",
+   "O‘quvchini jazolash",
+   "O‘quvchilarni taqqoslash",
+   "O‘qish jarayonida qayta aloqa berib rivojlanishni qo‘llab-quvvatlash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Qaysi biri sinf boshqaruvida zamonaviy texnologiyaga misol?",
+  "variantlar": [
+   "Interaktiv ta’lim platformasidan foydalanish",
+   "Faqat og‘zaki buyruq berish",
+   "Darsni rejasiz o‘tkazish",
+   "O‘quvchilarni guruhdan ajratish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Boshqaruv modelini tanlashda nimalar hisobga olinadi?",
+  "variantlar": [
+   "Faqat o‘qituvchining kayfiyati",
+   "Faqat sinf xonasining rangi",
+   "Sinfning yoshi, ehtiyoji, vazifasi va sharoiti",
+   "Faqat darslik hajmi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sinf muhitini loyihalashdan ko‘zlangan asosiy maqsad nima?",
+  "variantlar": [
+   "Faqat xonani bezash",
+   "Ta’lim, muloqot va rivojlanish uchun qulay sharoit yaratish",
+   "Faqat partalarni ko‘paytirish",
+   "O‘quvchilar harakatini cheklash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Ergonomik sinf muhiti nimani hisobga oladi?",
+  "variantlar": [
+   "Faqat devor rangini",
+   "Faqat texnika sonini",
+   "Faqat o‘qituvchi ehtiyojini",
+   "Yorug‘lik, havo, mebel va qulaylik talablarini"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Partalarni guruh shaklida joylashtirish qaysi faoliyatga ko‘proq mos?",
+  "variantlar": [
+   "Hamkorlikdagi topshiriqlar va munozaraga",
+   "Faqat individual nazoratga",
+   "Ma’ruza tinglashga doimo",
+   "Imtihon tartibiga"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Sinf qoidalari qanday bo‘lishi maqsadga muvofiq?",
+  "variantlar": [
+   "Noaniq va ko‘p",
+   "Faqat jazolarga asoslangan",
+   "Aniq, tushunarli va birgalikda kelishilgan",
+   "Faqat og‘zaki aytiladigan"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sinfning psixologik muhiti nimaga bog‘liq?",
+  "variantlar": [
+   "Faqat xona kattaligiga",
+   "Ishonch, hurmat va xavfsizlik hissiga",
+   "Faqat darslik turiga",
+   "Faqat baholar soniga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinf zonalarini tashkil etish nimaga yordam beradi?",
+  "variantlar": [
+   "O‘quvchini doimiy joyida ushlab turishga",
+   "Dars vaqtini qisqartirishga",
+   "Nazoratni bekor qilishga",
+   "Faoliyat turlarini tartibli tashkil etishga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Inklyuziv muhit uchun qaysi shart muhim?",
+  "variantlar": [
+   "Barcha o‘quvchilar uchun qulay foydalanish imkoniyati",
+   "Faqat yuqori natijali o‘quvchilarni qo‘llash",
+   "Farqlarni e’tiborsiz qoldirish",
+   "Bir xil topshiriqni o‘zgartirmaslik"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Sinf tuzilishini tashkil etishda o‘quvchilar soni nima uchun muhim?",
+  "variantlar": [
+   "Faqat baho qo‘yish uchun",
+   "Faqat davomat uchun",
+   "Joylashuv va o‘zaro hamkorlikni rejalash uchun",
+   "Faqat sinf rahbarini tanlash uchun"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Vizual tartib va belgilar qanday yordam beradi?",
+  "variantlar": [
+   "O‘quvchilarni chalg‘itadi",
+   "Yo‘nalish va qoidalarni tez anglashga yordam beradi",
+   "Muloqotni to‘xtatadi",
+   "Baholashni almashtiradi"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinf muhitini muntazam tahlil qilish nimaga xizmat qiladi?",
+  "variantlar": [
+   "Qoidalarni bekor qilishga",
+   "Faqat xonani qayta bo‘yashga",
+   "O‘quvchilarni saralashga",
+   "Muhitni ehtiyojlarga mos ravishda takomillashtirishga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ichki motivatsiya nima?",
+  "variantlar": [
+   "Faoliyatga qiziqish va shaxsiy ehtiyoj sababli intilish",
+   "Faqat mukofot uchun ishlash",
+   "Jazodan qo‘rqish",
+   "Boshqalarga taqlid qilish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Tashqi motivatsiyaga qaysi misol mos?",
+  "variantlar": [
+   "Bilishga qiziqish",
+   "Shaxsiy maqsad",
+   "Baho yoki mukofot olish istagi",
+   "Mavzudan zavqlanish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Maslou ehtiyojlar ierarxiyasida qaysi ehtiyoj yuqori darajaga kiradi?",
+  "variantlar": [
+   "Fiziologik ehtiyoj",
+   "Xavfsizlik",
+   "Tegishlilik",
+   "O‘zini ro‘yobga chiqarish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quv motivatsiyasini oshirishning samarali yo‘li qaysi?",
+  "variantlar": [
+   "Faqat tanbeh berish",
+   "Mazmunli vazifa va ijobiy qayta aloqa berish",
+   "O‘quvchini boshqalar bilan kamsitib taqqoslash",
+   "Mustaqil fikrni cheklash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Ijobiy mustahkamlash nimani anglatadi?",
+  "variantlar": [
+   "Maqbul xatti-harakatdan keyin rag‘bat berishni",
+   "Har bir xatoni jazolashni",
+   "Qoidalarni yashirishni",
+   "O‘quvchini e’tiborsiz qoldirishni"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Xulq-atvorni boshqarishda izchillik nima uchun zarur?",
+  "variantlar": [
+   "O‘quvchini qo‘rqitish uchun",
+   "Qoidalarni murakkablashtirish uchun",
+   "Kutilmalar va oqibatlarning barqarorligini ta’minlash uchun",
+   "Barcha xatti-harakatni jazolash uchun"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Maqsad qo‘yish motivatsiyaga qanday ta’sir qiladi?",
+  "variantlar": [
+   "Mas’uliyatni kamaytiradi",
+   "Faoliyatni chalkashtiradi",
+   "Faqat raqobatni kuchaytiradi",
+   "Harakat yo‘nalishi va natijani anglashga yordam beradi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quvchining o‘zini o‘zi boshqarishi nimani bildiradi?",
+  "variantlar": [
+   "Faqat o‘qituvchi nazoratini",
+   "O‘z xatti-harakati va o‘qishini ongli tartibga solishni",
+   "Qoidalardan voz kechishni",
+   "Faqat mustaqil ishlashni"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qayta aloqa qanday bo‘lishi kerak?",
+  "variantlar": [
+   "Aniq, o‘z vaqtida va rivojlantiruvchi",
+   "Faqat tanqidiy",
+   "Kechiktirilgan va noaniq",
+   "Faqat umumiy maqtov"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Motivatsiya pasayganda o‘qituvchi avvalo nima qilishi kerak?",
+  "variantlar": [
+   "Darhol jazolashi",
+   "O‘quvchini darsdan chetlatishi",
+   "Sabablarni aniqlab, qo‘llab-quvvatlash usulini tanlashi",
+   "Topshiriqlarni ko‘paytirishi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Proaktiv boshqaruvning mohiyati nima?",
+  "variantlar": [
+   "Muammo yuz bergach chora ko‘rish",
+   "Faqat jazolash",
+   "Xulqdagi qiyinchiliklarni oldindan kamaytiruvchi sharoit yaratish",
+   "Qoidalarni bekor qilish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Reaktiv boshqaruv qachon qo‘llanadi?",
+  "variantlar": [
+   "Muammo yuzaga kelganidan keyin unga javob berishda",
+   "Muammo yuzaga kelishidan oldin",
+   "Faqat reja tuzishda",
+   "Faqat dars boshida"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Xulq-atvorni funksional baholash nimani aniqlashga qaratiladi?",
+  "variantlar": [
+   "O‘quvchining bahosini",
+   "Faqat xatti-harakat nomini",
+   "Sinfdagi o‘quvchilar sonini",
+   "Xatti-harakatning sababi va vazifasini"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "ABC modelidagi A harfi nimani bildiradi?",
+  "variantlar": [
+   "Natija",
+   "Xatti-harakatdan oldingi vaziyat yoki omil",
+   "Xatti-harakatning o‘zi",
+   "Baholash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "ABC modelidagi B harfi nimani anglatadi?",
+  "variantlar": [
+   "Atrof-muhit",
+   "Mukofot",
+   "Kuzatiladigan xatti-harakat",
+   "Oqibat"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "ABC modelidagi C harfi nimani bildiradi?",
+  "variantlar": [
+   "Xatti-harakatdan keyingi oqibat",
+   "Oldingi vaziyat",
+   "O‘quv maqsadi",
+   "Sinf qoidasi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Maqbul xulqni o‘rgatishning samarali usuli qaysi?",
+  "variantlar": [
+   "Faqat tanbeh",
+   "Xulqni e’tiborsiz qoldirish",
+   "Noaniq talablar",
+   "Kutilayotgan xatti-harakatni ko‘rsatish va mashq qildirish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Reaktiv chorada qaysi yondashuv pedagogik jihatdan ma’qul?",
+  "variantlar": [
+   "Hissiyot bilan javob berish",
+   "Xotirjam, mutanosib va xavfsiz javob qaytarish",
+   "Ommaviy kamsitish",
+   "Jamoaviy jazolash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Xulq-atvorni tasniflashda qaysi mezonlar muhim?",
+  "variantlar": [
+   "Faqat o‘quvchining yoshi",
+   "Faqat bahosi",
+   "Davomiyligi, tez-tezligi, kuchi va vaziyat",
+   "Faqat tashqi ko‘rinishi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Proaktiv sinf boshqaruviga qaysi misol kiradi?",
+  "variantlar": [
+   "Aniq qoidalar va oldindan o‘rgatilgan tartiblarni joriy etish",
+   "Har bir xatoga jazo berish",
+   "Muammoni yashirish",
+   "O‘quvchi bilan muloqotdan qochish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik kommunikatsiya nima?",
+  "variantlar": [
+   "Faqat buyruq berish",
+   "O‘qituvchi va o‘quvchilar o‘rtasidagi maqsadli pedagogik muloqot",
+   "Faqat yozma nazorat",
+   "Faqat ota-onalar bilan aloqa"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Samarali tinglashning muhim belgisi qaysi?",
+  "variantlar": [
+   "Suhbatdosh gapini bo‘lish",
+   "Darhol hukm chiqarish",
+   "Faqat o‘z fikrini aytish",
+   "Diqqat bilan tinglash va aniqlashtiruvchi savol berish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Noverbal kommunikatsiyaga nima kiradi?",
+  "variantlar": [
+   "Mimika, imo-ishora va tana holati",
+   "Faqat yozma matn",
+   "Faqat darslik",
+   "Faqat baholash mezoni"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik nutqning asosiy talabi qaysi?",
+  "variantlar": [
+   "Murakkab va tushunarsiz bo‘lish",
+   "Juda tez aytilishi",
+   "Aniq, ravon va yoshga mos bo‘lishi",
+   "Faqat baland ovozda bo‘lishi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Empatiya nima?",
+  "variantlar": [
+   "Boshqani tanqid qilish",
+   "Boshqa insonning holatini tushunishga intilish",
+   "Suhbatni boshqarish",
+   "Talabni bekor qilish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qayta aloqa kommunikatsiyada qanday vazifani bajaradi?",
+  "variantlar": [
+   "Muloqotni to‘xtatadi",
+   "Faqat nazorat qiladi",
+   "Faqat maqtaydi",
+   "Xabar tushunilganini aniqlash va faoliyatni yaxshilashga yordam beradi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ochiq savolning xususiyati qaysi?",
+  "variantlar": [
+   "Kengroq fikr va izoh talab qiladi",
+   "Faqat ha yoki yo‘q javobini talab qiladi",
+   "Javobni oldindan belgilaydi",
+   "Muloqotni cheklaydi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik muloqotdagi to‘siqqa qaysi misol mos?",
+  "variantlar": [
+   "Hurmat bilan murojaat qilish",
+   "Aniq ko‘rsatma berish",
+   "Kamsituvchi ohang va stereotiplar",
+   "Faol tinglash"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Kommunikativ kompetensiya nimani o‘z ichiga oladi?",
+  "variantlar": [
+   "Faqat grammatik bilimni",
+   "Muloqotni vaziyatga mos tashkil etish ko‘nikmalarini",
+   "Faqat baland ovozni",
+   "Faqat yozish tezligini"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinfda ishonchli muloqot muhiti qanday shakllanadi?",
+  "variantlar": [
+   "O‘quvchi fikrini tinglash va hurmat qilish orqali",
+   "Xatolarni masxara qilish orqali",
+   "Faqat buyruqlar orqali",
+   "Savollarni taqiqlash orqali"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik konflikt nima?",
+  "variantlar": [
+   "Faqat intizom buzilishi",
+   "Faqat baholashdagi xato",
+   "Pedagogik munosabatlarda manfaat, qarash yoki ehtiyojlar to‘qnashuvi",
+   "Har qanday savol-javob"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Konfliktning konstruktiv yakuni nimaga olib keladi?",
+  "variantlar": [
+   "Munosabatlarning uzilishiga",
+   "Muammoni chuqurlashtirishga",
+   "Aybdorni omma oldida jazolashga",
+   "O‘zaro tushunish va maqbul yechimga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Konfliktni hal etishda birinchi qadam qaysi?",
+  "variantlar": [
+   "Vaziyatni xolis aniqlash va tomonlarni tinglash",
+   "Darhol jazolash",
+   "Bir tomonni ayblash",
+   "Muammoni inkor etish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Muzokara usulining mohiyati nima?",
+  "variantlar": [
+   "Bir tomonning talabini majburlash",
+   "Tomonlarning manfaatlarini muhokama qilib kelishuv izlash",
+   "Suhbatdan qochish",
+   "Ayblovlarni kuchaytirish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Mediatsiya jarayonida mediatorning vazifasi nima?",
+  "variantlar": [
+   "Tomonlardan birini qo‘llash",
+   "Jazo belgilash",
+   "Xolis vositachilik qilib muloqotni tashkil etish",
+   "Qarorni majburan qabul qildirish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Konflikt profilaktikasiga nima kiradi?",
+  "variantlar": [
+   "Noaniq qoidalar",
+   "O‘quvchilarni taqqoslash",
+   "Muammolarni yashirish",
+   "Hurmat, aniq qoidalar va ochiq muloqot"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Thomas–Kilmann modelida nechta asosiy konflikt uslubi ajratiladi?",
+  "variantlar": [
+   "Besh",
+   "Ikki",
+   "Uch",
+   "Yetti"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Murosaga kelish uslubining xususiyati qaysi?",
+  "variantlar": [
+   "Faqat o‘z manfaatini himoya qilish",
+   "Har ikki tomon ma’lum darajada yon berishi",
+   "Muammodan qochish",
+   "Boshqa tomonni majburlash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Konflikt paytida emotsional o‘zini boshqarish nima uchun muhim?",
+  "variantlar": [
+   "Bahsni kuchaytirish uchun",
+   "Aybdorni tez topish uchun",
+   "Vaziyatga xolis va vazmin munosabat bildirish uchun",
+   "Muloqotni uzish uchun"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Konfliktdan keyingi tahlil nimaga yordam beradi?",
+  "variantlar": [
+   "Faqat jazoni kuchaytirishga",
+   "Muammoni unutishga",
+   "Tomonlarni ajratishga",
+   "Sabablarni aniqlash va takrorlanishining oldini olishga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Pedagogik texnika nima?",
+  "variantlar": [
+   "O‘qituvchining o‘zini tutishi, nutqi va muloqotini boshqarish mahorati",
+   "Faqat texnik vositalardan foydalanish",
+   "Faqat dars rejasini yozish",
+   "Faqat baholash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik texnikaning ichki tarkibiga nima kiradi?",
+  "variantlar": [
+   "Sinf mebelini joylashtirish",
+   "O‘z ruhiy holati va hissiyotlarini boshqarish",
+   "Darslik tanlash",
+   "Davomat jadvali"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Pedagogik texnikaning tashqi tarkibiga qaysi biri kiradi?",
+  "variantlar": [
+   "Faqat bilim darajasi",
+   "Faqat xotira",
+   "Nutq, mimika, pantomimika va tashqi ifoda",
+   "Faqat rejalashtirish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘qituvchi ovozidan samarali foydalanish nimani talab qiladi?",
+  "variantlar": [
+   "Doimo baqirishni",
+   "Bir xil ohangda gapirishni",
+   "Juda tez gapirishni",
+   "Ohang, sur’at, balandlik va pauzani vaziyatga moslashtirishni"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Pedagogik takt nima?",
+  "variantlar": [
+   "Vaziyatga mos, odobli va me’yorli munosabat ko‘rsatish",
+   "Har doim qattiqqo‘l bo‘lish",
+   "O‘quvchini omma oldida tanqid qilish",
+   "Talablarni bekor qilish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘zini o‘zi boshqarish ko‘nikmasi qanday rivojlanadi?",
+  "variantlar": [
+   "Faqat nazariy ma’ruza bilan",
+   "Refleksiya, mashq va o‘z faoliyatini tahlil qilish bilan",
+   "Faqat jazolash bilan",
+   "Boshqalarni kuzatmaslik bilan"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Pantomimika nimani anglatadi?",
+  "variantlar": [
+   "Nutqning grammatik tuzilishini",
+   "Ovoz balandligini",
+   "Tana va qo‘l harakatlari orqali ifodani",
+   "Yozma nutqni"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Mimika pedagogik muloqotda qanday ahamiyatga ega?",
+  "variantlar": [
+   "Hech qanday ahamiyatga ega emas",
+   "Faqat bezak vazifasini bajaradi",
+   "O‘quvchini chalg‘itadi",
+   "Hissiy munosabat va kayfiyatni noverbal ifodalaydi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Pedagogik texnikani shakllantirishning samarali yo‘li qaysi?",
+  "variantlar": [
+   "Mashq, kuzatish, tahlil va qayta aloqa",
+   "Faqat tayyor matn yodlash",
+   "Muloqotdan qochish",
+   "Faqat tashqi ko‘rinishga e’tibor"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik texnika nima uchun zarur?",
+  "variantlar": [
+   "Faqat darsni tez tugatish uchun",
+   "Ta’limiy ta’sir va muloqot samaradorligini oshirish uchun",
+   "Faqat tartib buzganlarni jazolash uchun",
+   "Faqat hujjat to‘ldirish uchun"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Inklyuziv ta’limning asosiy g‘oyasi nima?",
+  "variantlar": [
+   "Alohida ehtiyojli bolalarni ajratish",
+   "Faqat bir xil qobiliyatli bolalarni o‘qitish",
+   "Barcha o‘quvchilar uchun teng ishtirok va ta’lim imkoniyatini yaratish",
+   "Faqat individual ta’lim berish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Universal dizayn for learning (UDL) nimani nazarda tutadi?",
+  "variantlar": [
+   "Barcha uchun yagona usul",
+   "Faqat yozma topshiriq",
+   "Faqat raqamli dars",
+   "Axborotni taqdim etish, ishtirok va ifodalashning turli yo‘llarini taklif etish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Differensial ta’lim nima?",
+  "variantlar": [
+   "O‘quvchilarning ehtiyoj va tayyorgarligiga mos ta’limni tashkil etish",
+   "Barcha topshiriqni bir xil murakkablikda berish",
+   "Faqat kuchli o‘quvchilar bilan ishlash",
+   "Baholashdan voz kechish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Maqbul moslashtirishga qaysi misol kiradi?",
+  "variantlar": [
+   "O‘quvchini darsdan chetlatish",
+   "Topshiriqni bajarish uchun qo‘shimcha vaqt berish",
+   "Barcha yordamni bekor qilish",
+   "O‘quvchini kamsitish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Inklyuziv sinfda hamkorlik kimlar o‘rtasida muhim?",
+  "variantlar": [
+   "Faqat o‘quvchilar orasida",
+   "Faqat rahbariyat orasida",
+   "O‘qituvchi, oila, mutaxassis va o‘quvchi o‘rtasida",
+   "Faqat fan o‘qituvchilari orasida"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Individual ta’lim rejasi nimaga xizmat qiladi?",
+  "variantlar": [
+   "Sinf qoidalarini bekor qilishga",
+   "Faqat baholarni oshirishga",
+   "O‘quvchini guruhdan ajratishga",
+   "Muayyan o‘quvchining ehtiyojiga mos maqsad va yordamni belgilashga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Inklyuziv muhitda kamsitishga munosabat qanday bo‘lishi kerak?",
+  "variantlar": [
+   "Oldini olish va zudlik bilan pedagogik choralar ko‘rish",
+   "E’tiborsiz qoldirish",
+   "Hazil sifatida qabul qilish",
+   "Faqat ota-onaga yuklash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Yordamchi texnologiyalar vazifasi nima?",
+  "variantlar": [
+   "Ta’lim mazmunini kamaytirish",
+   "O‘quvchining ishtiroki va mustaqilligini qo‘llab-quvvatlash",
+   "Faqat o‘qituvchi ishini almashtirish",
+   "Baholashni bekor qilish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Inklyuziv baholash qanday tashkil etiladi?",
+  "variantlar": [
+   "Faqat bitta shaklda",
+   "Faqat tezlikka qarab",
+   "O‘quvchining imkoniyati va belgilangan maqsadlarni hisobga olib",
+   "Boshqalar bilan solishtirib"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Inklyuziv sinf boshqaruvida asosiy qadriyat qaysi?",
+  "variantlar": [
+   "Raqobat",
+   "Bir xillik",
+   "Ajratish",
+   "Teng qadr-qimmat va ishtirok"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf jamoasi nima?",
+  "variantlar": [
+   "Umumiy maqsad, faoliyat va munosabatlar bilan birlashgan o‘quvchilar guruhi",
+   "Faqat bir xonada o‘tirgan bolalar",
+   "Faqat do‘stlar guruhi",
+   "Faqat rasmiy ro‘yxat"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Jamoani shakllantirishda umumiy maqsadning vazifasi nima?",
+  "variantlar": [
+   "Raqobatni kuchaytirish",
+   "A’zolar faoliyatini bir yo‘nalishga birlashtirish",
+   "Individual fikrni yo‘qotish",
+   "Faqat nazoratni kuchaytirish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "A.S. Makarenko jamoa nazariyasida qanday tushunchaga alohida e’tibor bergan?",
+  "variantlar": [
+   "Faqat individual jazoga",
+   "Faqat dars metodiga",
+   "Jamoa istiqboli va jamoaviy mas’uliyatga",
+   "Faqat baholashga"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Jamoa shakllanishining dastlabki bosqichida nima muhim?",
+  "variantlar": [
+   "O‘zini o‘zi boshqarishni to‘liq topshirish",
+   "Talablarni bekor qilish",
+   "Rasmiy yetakchilarni chetlatish",
+   "Pedagogning tashkilotchilik talablari va umumiy qoidalarni belgilashi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Jamoaning rivojlangan bosqichida qanday belgi kuzatiladi?",
+  "variantlar": [
+   "Faollar va o‘zini o‘zi boshqarishning shakllanishi",
+   "Umumiy maqsadning yo‘qligi",
+   "Har bir o‘quvchining alohida harakati",
+   "Qoidalarning ishlamasligi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Jamoaviy an’analar nima uchun kerak?",
+  "variantlar": [
+   "Faqat marosim o‘tkazish uchun",
+   "Birdamlik va umumiy identifikatsiyani mustahkamlash uchun",
+   "O‘quvchini cheklash uchun",
+   "Baholash o‘rniga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinf faollari qanday vazifani bajaradi?",
+  "variantlar": [
+   "O‘qituvchi o‘rniga dars o‘tadi",
+   "Faqat nazorat qiladi",
+   "Jamoa ishlarini tashkil etish va tengdoshlarni birlashtirishga ko‘maklashadi",
+   "Faqat intizomiy jazo beradi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Jamoada sog‘lom munosabatlarni shakllantirish uchun nima zarur?",
+  "variantlar": [
+   "Faqat musobaqa",
+   "Doimiy tanqid",
+   "Bir xil fikrlash",
+   "O‘zaro hurmat, hamkorlik va mas’uliyat"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Jamoani o‘rganishning pedagogik usuli qaysi?",
+  "variantlar": [
+   "Kuzatish, suhbat va sotsiometrik tahlil",
+   "Faqat imtihon",
+   "Faqat yozma diktant",
+   "Faqat davomat"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Jamoaning o‘zini o‘zi boshqarishi nimani anglatadi?",
+  "variantlar": [
+   "Pedagogning butunlay chetga chiqishini",
+   "O‘quvchilarning umumiy ishlarni mas’uliyat bilan rejalashi va bajarishini",
+   "Qoidalarsiz faoliyatni",
+   "Faqat sinf sardori qarorini"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Tarbiya metodi nima?",
+  "variantlar": [
+   "Faqat dars turi",
+   "Faqat rag‘bat",
+   "Tarbiyaviy maqsadga erishish uchun ta’sir ko‘rsatish usuli",
+   "Faqat nazorat shakli"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Ishontirish metodiga qaysi usul kiradi?",
+  "variantlar": [
+   "Jazo",
+   "Musobaqa",
+   "Kun tartibi",
+   "Suhbat, tushuntirish va munozara"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Mashq qildirish metodining mohiyati nima?",
+  "variantlar": [
+   "Ijobiy xulq va odatlarni muntazam amalda shakllantirish",
+   "Faqat nazariy ma’lumot berish",
+   "Faqat baholash",
+   "Faqat kuzatish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Rag‘batlantirish metodining vazifasi qaysi?",
+  "variantlar": [
+   "Qo‘rquvni kuchaytirish",
+   "Ijobiy xatti-harakat va faollikni qo‘llab-quvvatlash",
+   "O‘quvchini kamsitish",
+   "Qoidalarni bekor qilish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Tarbiya shakliga qaysi misol mos?",
+  "variantlar": [
+   "Tushuntirish",
+   "Mashq",
+   "Sinf soati va jamoaviy tadbir",
+   "Tanbeh"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Jamoaviy ijodiy ishlar qanday natija beradi?",
+  "variantlar": [
+   "Faqat musobaqani kuchaytiradi",
+   "O‘quvchini ajratadi",
+   "Mas’uliyatni kamaytiradi",
+   "Hamkorlik, tashabbus va ijodkorlikni rivojlantiradi"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Talab qo‘yish metodida qaysi jihat muhim?",
+  "variantlar": [
+   "Talabning aniq, asosli va izchil bo‘lishi",
+   "Talabning doim o‘zgarishi",
+   "Faqat jazoga tayanish",
+   "O‘quvchi yoshini hisobga olmaslik"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Tarbiya metodini tanlash nimaga bog‘liq?",
+  "variantlar": [
+   "Faqat o‘qituvchi kayfiyatiga",
+   "Maqsad, yosh, individual xususiyat va vaziyatga",
+   "Faqat sinf xonasiga",
+   "Faqat dars vaqtiga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘z-o‘zini tarbiyalash qanday jarayon?",
+  "variantlar": [
+   "Boshqalarni nazorat qilish",
+   "Faqat kundalik yozish",
+   "Shaxsning o‘z sifat va xulqini ongli takomillashtirishi",
+   "Faqat mukofot kutish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Tarbiya samaradorligini baholashda nima muhim?",
+  "variantlar": [
+   "Faqat tadbirlar soni",
+   "Faqat intizomiy choralar",
+   "Faqat hisobot hajmi",
+   "Xulq, munosabat va qadriyatlardagi ijobiy o‘zgarishlar"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf rahbarining asosiy vazifasi qaysi?",
+  "variantlar": [
+   "Sinfdagi ta’lim-tarbiya ishlarini muvofiqlashtirish",
+   "Faqat baho qo‘yish",
+   "Faqat dars o‘tish",
+   "Faqat hujjat saqlash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik liderlik nimani anglatadi?",
+  "variantlar": [
+   "Lavozim kuchi bilan boshqarish",
+   "Umumiy maqsad sari boshqalarni ilhomlantirish va yo‘naltirish",
+   "Faqat buyruq berish",
+   "Faqat nazorat qilish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Lider va menejer o‘rtasidagi asosiy farq nimada?",
+  "variantlar": [
+   "Ikkalasi mutlaqo bir xil",
+   "Menejer faqat tarbiyalaydi",
+   "Lider ko‘proq yo‘nalish va ilhomlantirishga, menejer tashkil etish va nazoratga urg‘u beradi",
+   "Liderda mas’uliyat bo‘lmaydi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sinf rahbarining diagnostik faoliyati nimani o‘z ichiga oladi?",
+  "variantlar": [
+   "Faqat tadbir o‘tkazishni",
+   "Faqat ota-onaga xat yuborishni",
+   "Faqat baholashni",
+   "O‘quvchi va sinf jamoasining holatini o‘rganishni"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf rahbarining rejalashtirish faoliyati nima uchun kerak?",
+  "variantlar": [
+   "Tarbiyaviy ishlarni maqsadli va izchil tashkil etish uchun",
+   "Faqat hisobot to‘ldirish uchun",
+   "O‘quvchilarni saralash uchun",
+   "Darslarni bekor qilish uchun"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Delegatsiya nima?",
+  "variantlar": [
+   "Barcha vazifani o‘zi bajarish",
+   "Ayrim vazifa va mas’uliyatni boshqalarga topshirish",
+   "Vazifalarni bekor qilish",
+   "Faqat tanbeh berish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Liderlikning demokratik uslubi nimaga tayanadi?",
+  "variantlar": [
+   "Yakka qarorga",
+   "Majburlashga",
+   "Ishtirok, maslahatlashuv va hamkorlikka",
+   "Beparvolikka"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sinf rahbarining tarbiyaviy ta’siri nimaga asoslanishi kerak?",
+  "variantlar": [
+   "Faqat lavozimga",
+   "Faqat jazoga",
+   "Faqat rasmiy hujjatga",
+   "Shaxsiy namuna, pedagogik mahorat va ishonchga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf rahbari faoliyatida monitoringning vazifasi nima?",
+  "variantlar": [
+   "Jarayon va natijalarni kuzatib, zarur tuzatish kiritish",
+   "Faqat o‘quvchilarni jazolash",
+   "Faqat davomatni yashirish",
+   "Faqat tadbir sanasini belgilash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Samarali pedagogik liderning muhim sifati qaysi?",
+  "variantlar": [
+   "Murosasizlik",
+   "Mas’uliyat, adolat va kommunikativlik",
+   "Beparvolik",
+   "Faqat buyruqbozlik"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sinf rahbarining ota-onalar bilan hamkorligidan maqsad nima?",
+  "variantlar": [
+   "Faqat yig‘ilish o‘tkazish",
+   "Faqat kamchiliklarni aytish",
+   "Bola rivoji uchun oila va maktab hamkorligini ta’minlash",
+   "Mas’uliyatni ota-onaga yuklash"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Pedagogik hamkorlikning asosiy sharti qaysi?",
+  "variantlar": [
+   "Bir tomonlama axborot",
+   "Raqobat",
+   "Yashirin qarorlar",
+   "O‘zaro hurmat va umumiy maqsad"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ota-onalar yig‘ilishi qanday tashkil etilishi maqsadga muvofiq?",
+  "variantlar": [
+   "Aniq maqsad, kun tartibi va muloqot asosida",
+   "Faqat tanqid shaklida",
+   "Faqat ma’ruza bilan",
+   "Rejasiz"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘quvchi bilan individual suhbatning afzalligi nima?",
+  "variantlar": [
+   "Ommaviy bosimni kuchaytirish",
+   "Shaxsiy ehtiyoj va muammoni chuqurroq anglash",
+   "Boshqalar bilan solishtirish",
+   "Jamoa fikrini majburlash"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Pedagogik jamoa bilan hamkorlikda sinf rahbari nima qiladi?",
+  "variantlar": [
+   "Fan o‘qituvchilarini almashtiradi",
+   "Faqat nazorat qiladi",
+   "O‘quvchi rivoji bo‘yicha axborot almashadi va ishlarni muvofiqlashtiradi",
+   "Faqat hujjat topshiradi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Samaradorlik mezoni nimani bildiradi?",
+  "variantlar": [
+   "Faoliyat nomini",
+   "Tadbirlar ro‘yxatini",
+   "O‘qituvchining ish vaqtini",
+   "Natijani baholash uchun foydalaniladigan ko‘rsatkichni"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Sinf rahbari faoliyatida monitoring nimani aniqlaydi?",
+  "variantlar": [
+   "Reja va natijalar o‘rtasidagi holatni",
+   "Faqat o‘quvchi sonini",
+   "Faqat xona jihozini",
+   "Faqat darslik turini"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Hamkorlik samaradorligini baholashda qaysi ma’lumot muhim?",
+  "variantlar": [
+   "Faqat yig‘ilish bayonnomasi",
+   "O‘quvchi rivoji, ota-ona ishtiroki va pedagoglar fikri",
+   "Faqat tadbir fotosurati",
+   "Faqat sinf sardori fikri"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Maxfiylik tamoyili nimani talab qiladi?",
+  "variantlar": [
+   "O‘quvchi muammosini hammaga aytishni",
+   "Ma’lumotni ijtimoiy tarmoqqa joylashni",
+   "Shaxsiy ma’lumotlarni faqat zarur va vakolatli doirada muhokama qilishni",
+   "Har qanday ma’lumotni tarqatishni"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Hamkorlikdagi qarorlar qanday bo‘lishi kerak?",
+  "variantlar": [
+   "Faqat bir tomon manfaatiga xizmat qiladigan",
+   "Noaniq",
+   "Baholashsiz",
+   "Bola manfaatlari va dalillarga tayangan"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Pedagogik qobiliyat nima?",
+  "variantlar": [
+   "Pedagogik faoliyatni muvaffaqiyatli bajarishga yordam beruvchi individual-psixologik xususiyatlar",
+   "Faqat tug‘ma iste’dod",
+   "Faqat fan bilimlari",
+   "Faqat ish tajribasi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Didaktik qobiliyat nimada namoyon bo‘ladi?",
+  "variantlar": [
+   "O‘quvchini jazolashda",
+   "Murakkab bilimni tushunarli bayon eta olishda",
+   "Faqat hujjat yuritishda",
+   "Faqat sinfni bezashda"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Kommunikativ qobiliyatning mazmuni qaysi?",
+  "variantlar": [
+   "Faqat ko‘p gapirish",
+   "Faqat yozish",
+   "O‘quvchilar bilan samarali aloqa o‘rnatish",
+   "Faqat buyruq berish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Perseptiv qobiliyat nimani anglatadi?",
+  "variantlar": [
+   "Darsni rejalash",
+   "Ovoz balandligini boshqarish",
+   "Fan mazmunini bilish",
+   "O‘quvchining ichki holati va kechinmalarini anglay olish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Tashkilotchilik qobiliyati nimada ko‘rinadi?",
+  "variantlar": [
+   "Jamoa faoliyatini rejalash va uyushtirishda",
+   "Faqat ma’ruza qilishda",
+   "Faqat baho qo‘yishda",
+   "Faqat tinglashda"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Akademik qobiliyat qaysi xususiyat bilan bog‘liq?",
+  "variantlar": [
+   "Faqat intizom",
+   "O‘z fanini chuqur bilish va ilmiy izlanishga moyillik",
+   "Faqat tashqi ko‘rinish",
+   "Faqat tez yozish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Nutq qobiliyati nimani ta’minlaydi?",
+  "variantlar": [
+   "Faqat baland ovozni",
+   "Faqat tez gapirishni",
+   "Fikrni aniq, mantiqli va ta’sirchan ifodalashni",
+   "Faqat yod olishni"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Pedagogik xayol qobiliyati nimaga yordam beradi?",
+  "variantlar": [
+   "Faqat o‘tgan darsni takrorlashga",
+   "O‘quvchini jazolashga",
+   "Faqat baholashga",
+   "O‘quvchi rivojini oldindan tasavvur qilib, pedagogik yechim topishga"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Pedagogik qobiliyatni rivojlantirish yo‘li qaysi?",
+  "variantlar": [
+   "Amaliyot, refleksiya, malaka oshirish va o‘z ustida ishlash",
+   "Faqat diplom olish",
+   "Faqat tajribani takrorlash",
+   "Tanqidni inkor etish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Pedagogik qobiliyat va bilim o‘rtasidagi munosabat qanday?",
+  "variantlar": [
+   "Qobiliyat bilimni keraksiz qiladi",
+   "Ular o‘zaro bog‘liq va bir-birini to‘ldiradi",
+   "Bilim qobiliyatga ta’sir qilmaydi",
+   "Faqat qobiliyat yetarli"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv dasturi nima?",
+  "variantlar": [
+   "Faqat darslik mundarijasi",
+   "Faqat baholash jadvali",
+   "Fan mazmuni, maqsadi, natijalari va o‘qitish tartibini belgilovchi hujjat",
+   "Faqat dars jadvali"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Kompetensiyaviy yondashuvning markazida nima turadi?",
+  "variantlar": [
+   "Faqat ma’lumotni yodlash",
+   "Faqat nazariy bilim",
+   "Faqat imtihon",
+   "Bilim, ko‘nikma va munosabatlarni amaliy vaziyatda qo‘llash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Kompetensiya tushunchasi nimani ifodalaydi?",
+  "variantlar": [
+   "Muayyan faoliyatni bajarish uchun zarur bilim va tajribani qo‘llay olish",
+   "Faqat ma’lumotni eslab qolish",
+   "Faqat qoidani bilish",
+   "Faqat baho"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘quv dasturining maqsadi qanday bo‘lishi kerak?",
+  "variantlar": [
+   "Noaniq",
+   "Aniq va ta’lim natijalariga yo‘naltirilgan",
+   "Faqat mavzu nomidan iborat",
+   "Faqat o‘qituvchiga tegishli"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Konstruktivistik yondashuvda o‘quvchi qanday rol bajaradi?",
+  "variantlar": [
+   "Faqat tinglovchi",
+   "Faqat nusxa ko‘chiruvchi",
+   "Bilimni faol quruvchi va ma’no yaratuvchi",
+   "Faqat nazorat qilinuvchi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘quv mazmunini tanlashda qaysi mezon muhim?",
+  "variantlar": [
+   "Faqat hajm",
+   "Faqat tarixiy ketma-ketlik",
+   "Faqat murakkablik",
+   "Ilmiylik, dolzarblik, yoshga moslik va amaliy ahamiyat"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Fanlararo integratsiya nima?",
+  "variantlar": [
+   "Fanlar mazmuni va tushunchalari o‘rtasida bog‘lanish yaratish",
+   "Fanlarni bekor qilish",
+   "Faqat bir fan o‘qitish",
+   "Dars vaqtini qisqartirish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Ta’lim natijasi nimani ifodalaydi?",
+  "variantlar": [
+   "O‘qituvchi ishlatgan metodni",
+   "O‘quvchi ta’lim yakunida nimalarni bilishi va bajara olishini",
+   "Faqat mavzu nomini",
+   "Faqat dars davomiyligini"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Kompetensiyaviy baholash nimaga e’tibor beradi?",
+  "variantlar": [
+   "Faqat yodlangan ta’rifga",
+   "Faqat qatnashishga",
+   "Bilimni vaziyatda qo‘llash va muammoni hal etishga",
+   "Faqat tezlikka"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘quv dasturining vertikal izchilligi nimani anglatadi?",
+  "variantlar": [
+   "Bir sinf ichidagi mavzularni",
+   "Fanlararo bog‘lanishni",
+   "Faqat takrorlashni",
+   "Bosqichlar bo‘yicha mazmun va murakkablikning izchil rivojlanishini"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quv dasturini loyihalashning boshlang‘ich bosqichi qaysi?",
+  "variantlar": [
+   "Ehtiyoj va maqsadlarni tahlil qilish",
+   "Darslikni chop etish",
+   "Yakuniy baho qo‘yish",
+   "Mashg‘ulotni bekor qilish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Backward design yondashuvi nimadan boshlanadi?",
+  "variantlar": [
+   "Metod tanlashdan",
+   "Kutilayotgan ta’lim natijalarini belgilashdan",
+   "Darslik tanlashdan",
+   "Uy vazifasini berishdan"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv dasturini rejalashtirishda mazmun qanday tanlanadi?",
+  "variantlar": [
+   "Tasodifiy",
+   "Faqat o‘qituvchi xohishiga ko‘ra",
+   "Maqsad va natijalarga muvofiq",
+   "Faqat mavzular soniga qarab"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘quv dasturi loyihasida baholash qachon ko‘zda tutiladi?",
+  "variantlar": [
+   "Faqat kurs oxirida",
+   "Faqat imtihon kuni",
+   "Rejalashtirishga aloqasiz",
+   "Maqsad va natijalar bilan uzviy bog‘liq holda"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quv mazmunini ketma-ket joylashtirishda qaysi tamoyil muhim?",
+  "variantlar": [
+   "Oddiydan murakkabga va ma’lumdan noma’lumga",
+   "Murakkabdan tasodifiyga",
+   "Faqat alifbo tartibida",
+   "Faqat hajmiga qarab"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘quv dasturini loyihalashda manfaatdor tomonlar kimlar?",
+  "variantlar": [
+   "Faqat nashriyot",
+   "O‘quvchi, o‘qituvchi, ota-ona, mutaxassis va ta’lim tashkiloti",
+   "Faqat rahbar",
+   "Faqat baholovchi"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Dastur mazmunining mosligi nimani anglatadi?",
+  "variantlar": [
+   "Mavzularning ko‘pligini",
+   "Faqat zamonaviy atamalarni",
+   "Maqsad, mazmun, metod va baholashning o‘zaro uyg‘unligini",
+   "Faqat raqamli vositani"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Pilot sinovning vazifasi nima?",
+  "variantlar": [
+   "Dasturni darhol majburiy qilish",
+   "Faqat reklama qilish",
+   "Baholashni bekor qilish",
+   "Loyihani cheklangan sharoitda sinab, kamchiliklarni aniqlash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quv dasturini takomillashtirish nimaga asoslanadi?",
+  "variantlar": [
+   "Monitoring, tahlil va qayta aloqa natijalariga",
+   "Faqat taxminga",
+   "Faqat eski nusxaga",
+   "Faqat mavzu soniga"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Rejalashtirishda resurslar tahlili nima uchun zarur?",
+  "variantlar": [
+   "Faqat xarajatni oshirish uchun",
+   "Dastur amalga oshishi uchun zarur vaqt, kadr va vositalarni aniqlash uchun",
+   "Faqat hujjatni bezash uchun",
+   "Baholarni belgilash uchun"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Fan dasturida odatda nima belgilanadi?",
+  "variantlar": [
+   "Faqat o‘qituvchi ism-sharifi",
+   "Faqat xona raqami",
+   "Fan maqsadi, mazmuni, natijalari va o‘qitish yo‘nalishlari",
+   "Faqat tanaffus vaqti"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Taqvim-mavzu rejaning asosiy vazifasi nima?",
+  "variantlar": [
+   "Faqat baholarni yozish",
+   "Faqat davomatni belgilash",
+   "Faqat darslikni tanlash",
+   "Mavzularni vaqt va ketma-ketlik bo‘yicha taqsimlash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Darslikning asosiy didaktik vazifasi qaysi?",
+  "variantlar": [
+   "O‘quv mazmunini tizimli va tushunarli taqdim etish",
+   "Faqat nazorat qilish",
+   "Faqat rasm joylashtirish",
+   "Faqat o‘qituvchiga ko‘rsatma berish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘quv-metodik majmua tarkibiga nima kirishi mumkin?",
+  "variantlar": [
+   "Faqat dars jadvali",
+   "Darslik, metodik qo‘llanma, mashq daftari va raqamli resurslar",
+   "Faqat jurnal",
+   "Faqat sinf ro‘yxati"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Darslik matniga qo‘yiladigan muhim talab qaysi?",
+  "variantlar": [
+   "Murakkab va chalkash bo‘lish",
+   "Faqat uzun bo‘lish",
+   "Ilmiy to‘g‘rilik, tushunarlilik va yoshga moslik",
+   "Faqat terminlardan iborat bo‘lish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Taqvim-mavzu rejada soatlar qanday belgilanadi?",
+  "variantlar": [
+   "Tasodifiy",
+   "Faqat o‘quvchi soniga qarab",
+   "Faqat chorak oxirida",
+   "O‘quv reja va mavzular hajmiga muvofiq"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Metodik qo‘llanmaning vazifasi nima?",
+  "variantlar": [
+   "O‘qituvchiga ta’limni tashkil etish bo‘yicha tavsiyalar berish",
+   "Darslikni almashtirish",
+   "Faqat baho qo‘yish",
+   "O‘quvchini saralash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Darslikdagi topshiriqlar qanday bo‘lishi maqsadga muvofiq?",
+  "variantlar": [
+   "Faqat yodlashga qaratilgan",
+   "Turli murakkablikdagi va maqsadga mos",
+   "Faqat bir xil shaklda",
+   "Faqat nazariy"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv-metodik majmua komponentlari qanday bo‘lishi kerak?",
+  "variantlar": [
+   "Bir-biriga aloqasiz",
+   "Faqat bosma",
+   "Mazmun va metodik jihatdan o‘zaro uyg‘un",
+   "Faqat ko‘rgazmali"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Darslikni ekspertizadan o‘tkazishdan maqsad nima?",
+  "variantlar": [
+   "Faqat muqovasini tekshirish",
+   "Faqat sahifa sonini aniqlash",
+   "Faqat narxini belgilash",
+   "Ilmiy, metodik, til va dizayn sifatini baholash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ta’lim natijasi qanday ifodalanishi kerak?",
+  "variantlar": [
+   "Kuzatish va baholash mumkin bo‘lgan harakat orqali",
+   "Faqat mavzu nomi bilan",
+   "Faqat umumiy istak bilan",
+   "Faqat o‘qituvchi faoliyati bilan"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "SMART maqsaddagi M harfi nimani anglatadi?",
+  "variantlar": [
+   "Mazmunli",
+   "O‘lchanadigan",
+   "Majburiy",
+   "Moslashuvchan"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Bloom taksonomiyasida yuqori darajadagi kognitiv faoliyat qaysi?",
+  "variantlar": [
+   "Eslash",
+   "Tushunish",
+   "Yaratish",
+   "Tanib olish"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Mezonlarga asoslangan baholash nimani ta’minlaydi?",
+  "variantlar": [
+   "O‘quvchilarni tasodifiy baholashni",
+   "Faqat reytingni",
+   "Faqat yakuniy imtihonni",
+   "Oldindan belgilangan mezonlar bo‘yicha xolis baholashni"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Formativ baholash qachon amalga oshiriladi?",
+  "variantlar": [
+   "Ta’lim jarayoni davomida",
+   "Faqat yil oxirida",
+   "Faqat kirish imtihonida",
+   "Faqat attestatsiyada"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Summativ baholashning vazifasi nima?",
+  "variantlar": [
+   "Har bir qadamda maslahat berish",
+   "Muayyan bo‘lim yoki davr yakunidagi natijani aniqlash",
+   "Faqat o‘zini baholash",
+   "Faqat kuzatish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Rubrika nima?",
+  "variantlar": [
+   "Dars jadvali",
+   "O‘quv dasturi",
+   "Baholash mezonlari va darajalarini tavsiflovchi vosita",
+   "Faqat test varaqasi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Baholashning validligi nimani bildiradi?",
+  "variantlar": [
+   "Natijalar doimo bir xil chiqishini",
+   "Baholash tezligini",
+   "Topshiriqning qiyinligini",
+   "Vosita aynan o‘lchanishi kerak bo‘lgan xususiyatni o‘lchashini"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Ishonchlilik (reliability) nimani anglatadi?",
+  "variantlar": [
+   "Baholash natijalarining barqarorligi va izchilligini",
+   "Faqat bahoning yuqoriligini",
+   "Topshiriqning uzunligini",
+   "Faqat o‘qituvchi fikrini"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Ta’lim natijasi va baholash topshirig‘i o‘rtasida qanday aloqa bo‘lishi kerak?",
+  "variantlar": [
+   "Aloqa bo‘lmasligi mumkin",
+   "Bevosita muvofiqlik bo‘lishi kerak",
+   "Faqat mavzu nomi mos bo‘lsa yetarli",
+   "Faqat test bo‘lishi shart"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv reja nima?",
+  "variantlar": [
+   "Faqat fanlar ro‘yxati",
+   "Faqat darsliklar ro‘yxati",
+   "Fanlar, o‘qish ketma-ketligi va o‘quv yuklamasini belgilovchi hujjat",
+   "Faqat baholash mezoni"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Me’yoriy-huquqiy asoslar nimani belgilaydi?",
+  "variantlar": [
+   "Faqat o‘qituvchi uslubini",
+   "Faqat dars davomiyligini",
+   "Faqat sinf jihozini",
+   "Ta’lim faoliyatining qonuniy talablari va vakolatlarini"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Davlat ta’lim standarti vazifasi qaysi?",
+  "variantlar": [
+   "Ta’lim mazmuni va sifatiga qo‘yiladigan umumiy talablarni belgilash",
+   "Faqat darslik narxini belgilash",
+   "Faqat o‘qituvchi ta’tilini belgilash",
+   "Faqat sinf sonini belgilash"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘quv dasturini tatbiq etishda tashkiliy-pedagogik shartga nima kiradi?",
+  "variantlar": [
+   "Faqat reklama",
+   "Kadrlar, vaqt, resurs va metodik ta’minot",
+   "Faqat hisobot",
+   "Faqat imtihon"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv yuklamasi nimani anglatadi?",
+  "variantlar": [
+   "Faqat uy vazifasi hajmini",
+   "Faqat darslik sahifasini",
+   "O‘quvchining belgilangan davrdagi o‘quv faoliyati hajmini",
+   "Faqat tanaffus vaqtini"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Ta’lim dasturini joriy etishda monitoring nima uchun kerak?",
+  "variantlar": [
+   "Faqat hujjatlarni ko‘paytirish uchun",
+   "Faqat nazorat jazosi uchun",
+   "Darslarni qisqartirish uchun",
+   "Amalga oshirish holati va natijalarini kuzatish uchun"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "O‘quv dasturlariga o‘zgartirish kiritish qanday amalga oshirilishi kerak?",
+  "variantlar": [
+   "Belgilangan tartib va vakolatlar asosida",
+   "Istalgan vaqtda og‘zaki",
+   "Faqat o‘quvchi xohishiga ko‘ra",
+   "Hujjatsiz"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Tashkiliy muvofiqlashtirish nimani ta’minlaydi?",
+  "variantlar": [
+   "Fanlarni bir-biridan uzishni",
+   "Ishtirokchilar va jarayonlar faoliyatining uyg‘unligini",
+   "Faqat nazoratni",
+   "Faqat hujjat almashishni"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv dasturining amaliyotga mosligi nimaga bog‘liq?",
+  "variantlar": [
+   "Faqat sahifa soniga",
+   "Faqat nomiga",
+   "Resurslar, o‘quvchi ehtiyoji va ta’lim sharoitlariga",
+   "Faqat muqovasiga"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Ta’lim hujjatlari bilan ishlashda qaysi tamoyil muhim?",
+  "variantlar": [
+   "Taxminiylik",
+   "Norasmiylik",
+   "O‘zboshimchalik",
+   "Qonuniylik va hujjatlarning amaldagi tahririga rioya qilish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Raqamli ta’lim texnologiyalarining asosiy imkoniyati qaysi?",
+  "variantlar": [
+   "Ta’lim resurslari va o‘zaro aloqani raqamli muhitda tashkil etish",
+   "O‘qituvchini to‘liq keraksiz qilish",
+   "Baholashni bekor qilish",
+   "Barcha o‘quvchini bir xil o‘qitish"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "LMS qisqartmasi nimani anglatadi?",
+  "variantlar": [
+   "Learning Method Standard",
+   "Learning Management System",
+   "Lesson Monitoring Service",
+   "Language Model Software"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Sun’iy intellekt o‘quv dasturini ishlab chiqishda qanday yordam berishi mumkin?",
+  "variantlar": [
+   "Faqat hujjatni bezash",
+   "Faqat baho qo‘yish",
+   "Mavzu g‘oyalari, resurslar va topshiriqlar loyihasini tayyorlashda",
+   "O‘qituvchi qarorini avtomatik almashtirishda"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Generativ sun’iy intellektdan foydalanishda qaysi talab muhim?",
+  "variantlar": [
+   "Har qanday javobni tekshirmasdan qabul qilish",
+   "Shaxsiy ma’lumotlarni kiritish",
+   "Mualliflik huquqini e’tiborsiz qoldirish",
+   "Natijalarni tekshirish va tanqidiy baholash"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Raqamli savodxonlik nimani o‘z ichiga oladi?",
+  "variantlar": [
+   "Raqamli vositalardan xavfsiz, tanqidiy va samarali foydalanishni",
+   "Faqat tez yozishni",
+   "Faqat internetga kirishni",
+   "Faqat qurilma sotib olishni"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Adaptiv ta’lim texnologiyasi nima qiladi?",
+  "variantlar": [
+   "Barcha o‘quvchiga bir xil topshiriq beradi",
+   "O‘quvchining natijasi va ehtiyojiga qarab mazmun yoki murakkablikni moslashtiradi",
+   "Faqat davomatni belgilaydi",
+   "Faqat videoni namoyish etadi"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "O‘quv analitikasi (learning analytics) nimaga xizmat qiladi?",
+  "variantlar": [
+   "Faqat reklama tarqatishga",
+   "Faqat baho qo‘yishga",
+   "O‘quv jarayoni ma’lumotlarini tahlil qilib qarorlarni qo‘llab-quvvatlashga",
+   "Faqat dars jadvalini bezashga"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Sun’iy intellektdan foydalanishda akademik halollik nimani talab qiladi?",
+  "variantlar": [
+   "AI yaratgan ishni o‘ziniki deb ko‘rsatish",
+   "Manbalarni ko‘rsatmaslik",
+   "Barcha topshiriqni AIga topshirish",
+   "AI yordamidan foydalanishni qoidalarga muvofiq oshkor etish va mustaqil hissa qo‘shish"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Raqamli resurs tanlashda qaysi mezon muhim?",
+  "variantlar": [
+   "Pedagogik maqsadga moslik, qulaylik, xavfsizlik va foydalanish imkoniyati",
+   "Faqat ommabopligi",
+   "Faqat dizayni",
+   "Faqat bepul ekanligi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "AI natijalarida xatolik yoki tarafkashlik bo‘lishi mumkinligi nimani anglatadi?",
+  "variantlar": [
+   "AI doimo xatosiz ishlaydi",
+   "O‘qituvchi natijani tekshirishi va insoniy nazoratni saqlashi zarur",
+   "Manba tekshirish shart emas",
+   "AI qarori yakuniy hisoblanadi"
+  ],
+  "javob": 1
+ }
+]

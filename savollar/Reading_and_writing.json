@@ -1,0 +1,1002 @@
+[
+ {
+  "savol": "In the sentence 'The new policy had a profound impact on student attendance,' what does 'profound' most nearly mean?",
+  "variantlar": [
+   "Deep and significant",
+   "Temporary and minor",
+   "Confusing and loud",
+   "Sudden and accidental"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Read the sentence: 'Although the article was concise, it covered all the key arguments clearly.' What does 'concise' mean here?",
+  "variantlar": [
+   "Overly long and repetitive",
+   "Brief and to the point",
+   "Difficult to understand",
+   "Written in formal poetry"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "In a reading passage, 'reluctant' means:",
+  "variantlar": [
+   "Eager and excited",
+   "Careless and hasty",
+   "Unwilling or hesitant",
+   "Certain and confident"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which word best fits the context: 'Researchers found a strong ______ between regular reading and larger vocabulary size'?",
+  "variantlar": [
+   "hesitation",
+   "exaggeration",
+   "distraction",
+   "correlation"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What does 'ambiguous' mean when describing a sentence in an academic text?",
+  "variantlar": [
+   "Having more than one possible meaning",
+   "Completely factual and exact",
+   "Written in simple everyday speech",
+   "Short and easy to memorize"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "In the sentence 'The city decided to expand the public library,' 'expand' means:",
+  "variantlar": [
+   "Close down permanently",
+   "Increase in size or scope",
+   "Move to a basement",
+   "Reduce the opening hours"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which word is closest in meaning to 'inevitable' in 'Technological change is inevitable in modern education'?",
+  "variantlar": [
+   "Unlikely",
+   "Optional",
+   "Unavoidable",
+   "Secret"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "If an author 'illustrates' a point with an example, what is the author doing?",
+  "variantlar": [
+   "Contradicting the main idea",
+   "Ignoring the evidence",
+   "Ending the essay abruptly",
+   "Clarifying or demonstrating it"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What does 'scarce' mean in 'Clean water was scarce during the long summer drought'?",
+  "variantlar": [
+   "In short supply",
+   "Abundant and cheap",
+   "Polluted with salt",
+   "Frozen into ice"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "In the phrase 'a reliable source,' what does 'reliable' mean?",
+  "variantlar": [
+   "Recently published online",
+   "Trustworthy and consistent",
+   "Short and entertaining",
+   "Written by a beginner"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What does 'fluctuate' mean in 'Book sales fluctuate throughout the academic year'?",
+  "variantlar": [
+   "Stay completely flat",
+   "Drop to zero forever",
+   "Rise and fall irregularly",
+   "Double every single week"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which word means 'to make a problem less severe'?",
+  "variantlar": [
+   "Accelerate",
+   "Complicate",
+   "Duplicate",
+   "Mitigate"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "In the sentence 'The speaker gave a persuasive argument,' 'persuasive' means:",
+  "variantlar": [
+   "Able to convince others",
+   "Aggressive and rude",
+   "Vague and uncertain",
+   "Boring and slow"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What does 'subsequent' mean in 'In subsequent chapters, the author examines case studies'?",
+  "variantlar": [
+   "Earlier and outdated",
+   "Following in time or order",
+   "Unrelated and random",
+   "Summarized in a footnote"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "If a writer 'acknowledges' a limitation in a study, they:",
+  "variantlar": [
+   "Hide it from readers",
+   "Prove it is a myth",
+   "Admit or recognize it",
+   "Blame another researcher"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What does 'feasible' mean in 'Is that study schedule feasible for working students'?",
+  "variantlar": [
+   "Expensive and risky",
+   "Illegal and restricted",
+   "Impossible to measure",
+   "Possible and practical to do"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Which word best completes: 'The editorial took a critical ______ toward the new grading rule'?",
+  "variantlar": [
+   "stance",
+   "staircase",
+   "ingredient",
+   "appliance"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What does 'contradict' mean when two reports 'contradict' each other?",
+  "variantlar": [
+   "Repeat the exact same data",
+   "Conflict with or oppose each other",
+   "Support each other strongly",
+   "Translate into another language"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "In reading comprehension, 'explicit' information is:",
+  "variantlar": [
+   "Hidden between the lines",
+   "Guessed by the reader",
+   "Clearly and directly stated",
+   "Omitted from the text"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What does 'crucial' mean in 'Note-taking is crucial for effective exam preparation'?",
+  "variantlar": [
+   "Mildly amusing",
+   "Completely optional",
+   "Hard to pronounce",
+   "Extremely important"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is the 'main idea' of a paragraph in a reading passage?",
+  "variantlar": [
+   "The central point the paragraph makes",
+   "The longest sentence in the text",
+   "A minor detail or statistic",
+   "The title of the book"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "When a reading question asks you to make an 'inference,' what are you expected to do?",
+  "variantlar": [
+   "Copy a sentence word for word",
+   "Draw a logical conclusion from evidence in the text",
+   "Count how many paragraphs exist",
+   "Ignore the author's wording"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "If a passage's primary purpose is to 'persuade,' the author mainly wants to:",
+  "variantlar": [
+   "Tell a fictional story for fun",
+   "List dictionary definitions",
+   "Convince readers to accept a viewpoint or action",
+   "Provide a map of a city"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What does 'skimming' a text usually help you find?",
+  "variantlar": [
+   "The exact spelling of a rare name",
+   "A specific date in paragraph four",
+   "The meaning of a single prefix",
+   "The general overview or main idea"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "When is 'scanning' the most useful reading strategy?",
+  "variantlar": [
+   "Locating a specific fact, number, or keyword",
+   "Understanding the emotional tone of a poem",
+   "Evaluating the strength of an argument",
+   "Summarizing an entire chapter"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which phrase best describes an 'objective' tone in an informational article?",
+  "variantlar": [
+   "Emotional, angry, and personal",
+   "Neutral, fact-based, and unbiased",
+   "Sarcastic and mocking",
+   "Dramatic and exaggerated"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "In an argumentative text, what is a 'counterargument'?",
+  "variantlar": [
+   "A restatement of the introduction",
+   "A list of references at the end",
+   "An opposing viewpoint or objection",
+   "A personal greeting to the reader"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Why does an author include a 'concession' in an persuasive essay?",
+  "variantlar": [
+   "To admit the whole essay is wrong",
+   "To change the topic completely",
+   "To avoid using any evidence",
+   "To acknowledge a valid point on the other side before refuting it"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What role does a 'topic sentence' typically play in a body paragraph?",
+  "variantlar": [
+   "It states the main focus of that paragraph",
+   "It lists all sources cited in the essay",
+   "It repeats the title verbatim",
+   "It concludes the entire paper"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "If an author's tone is 'skeptical' toward a claim, the author:",
+  "variantlar": [
+   "Accepts the claim without question",
+   "Doubts the claim and looks for proof",
+   "Celebrates the claim enthusiastically",
+   "Translates the claim into French"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What does 'context' mean when figuring out an unfamiliar word while reading?",
+  "variantlar": [
+   "The font size used on the page",
+   "The number of pages in the book",
+   "The surrounding words, sentences, and situation",
+   "The name of the printing press"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "In a cause-and-effect passage, which signal word typically introduces an 'effect'?",
+  "variantlar": [
+   "Previously",
+   "Meanwhile",
+   "Although",
+   "Consequently"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Which signal phrase most clearly introduces a 'contrast'?",
+  "variantlar": [
+   "On the other hand",
+   "In addition to",
+   "For instance",
+   "As a result"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What is 'supporting evidence' in an expository or argumentative text?",
+  "variantlar": [
+   "An unrelated personal story",
+   "Facts, examples, data, or reasons backing a claim",
+   "A decorative image without captions",
+   "A blank space between sections"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "If a conclusion 'synthesizes' the main points of an essay, it:",
+  "variantlar": [
+   "Deletes every argument made earlier",
+   "Adds ten brand-new unrelated topics",
+   "Combines key ideas to show their broader significance",
+   "Copies the bibliography"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What is the difference between a 'fact' and an 'opinion' in reading?",
+  "variantlar": [
+   "A fact is always longer than an opinion",
+   "An opinion is always true in science",
+   "There is no difference in academic texts",
+   "A fact can be verified with evidence; an opinion expresses belief or judgment"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Why is identifying an author's 'bias' important when reading critically?",
+  "variantlar": [
+   "It helps you see if the text favors one side unfairly",
+   "It tells you how fast to read aloud",
+   "It replaces the need for a dictionary",
+   "It guarantees the text has grammar errors"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What does 'paraphrasing' mean in reading and writing?",
+  "variantlar": [
+   "Copying five sentences inside quotation marks",
+   "Restating ideas in your own words while keeping the meaning",
+   "Changing the facts to match your mood",
+   "Removing all verbs from a paragraph"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "When a paragraph uses 'chronological order,' how are ideas organized?",
+  "variantlar": [
+   "From most expensive to cheapest",
+   "Alphabetically by first letter",
+   "In sequence by time",
+   "By physical weight"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What does 'implicit' mean when a message is 'implicit' in a reading text?",
+  "variantlar": [
+   "Printed in bold capital letters",
+   "Defined in a footnote at the bottom",
+   "Repeated in every single sentence",
+   "Suggested or implied rather than directly stated"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is the primary function of a 'thesis statement' in an academic essay?",
+  "variantlar": [
+   "To state the central claim or controlling idea of the essay",
+   "To list every page number in the library",
+   "To greet the reader at the start",
+   "To end the final paragraph with a joke"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which feature makes a thesis statement 'effective' for an analytical or persuasive essay?",
+  "variantlar": [
+   "It is a simple dictionary definition",
+   "It is specific, arguable, and focused",
+   "It is a broad cliché like 'Life is complicated'",
+   "It asks a question without any answer"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What is 'coherence' in paragraph and essay writing?",
+  "variantlar": [
+   "Using only one-syllable words",
+   "Writing in all capital letters",
+   "Logical flow and clear organization of ideas",
+   "Adding random facts in every sentence"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What is 'cohesion' in writing?",
+  "variantlar": [
+   "The total word count of a document",
+   "The color of the ink on paper",
+   "Skipping punctuation marks",
+   "Grammatical and lexical links (like transitions and pronouns) connecting sentences"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is a 'hook' in the opening of an essay?",
+  "variantlar": [
+   "An engaging opening device to capture the reader's attention",
+   "The final sentence of the conclusion",
+   "A list of grading rubrics",
+   "A summary of counterarguments"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which transition best shows 'addition' between two supporting points?",
+  "variantlar": [
+   "Nevertheless",
+   "Furthermore",
+   "In contrast",
+   "Despite this"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which transition best signals 'cause and result'?",
+  "variantlar": [
+   "Whereas",
+   "On the contrary",
+   "Therefore",
+   "Instead"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What should a strong 'concluding paragraph' generally do?",
+  "variantlar": [
+   "Introduce a completely new unrelated argument",
+   "Apologize for not writing more pages",
+   "List unformatted raw notes",
+   "Restate the thesis in a fresh way, synthesize main points, and leave a final thought"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Why is a 'topic sentence' essential to paragraph unity?",
+  "variantlar": [
+   "It keeps all sentences in the paragraph focused on one central idea",
+   "It forces every sentence to be passive voice",
+   "It replaces the need for examples",
+   "It makes the paragraph only one word long"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What is 'unity' in an academic paragraph?",
+  "variantlar": [
+   "The paragraph uses five different topics at once",
+   "Every sentence supports and relates to the paragraph's main idea",
+   "All sentences start with the word 'The'",
+   "The paragraph has no concluding thought"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which sentence is the best 'topic sentence' for a paragraph about digital dictionaries?",
+  "variantlar": [
+   "Paper was invented in ancient China many centuries ago.",
+   "Blue is a popular color for notebook covers.",
+   "Digital dictionaries speed up vocabulary lookup, though learners still need context to choose exact meanings.",
+   "Some students drink coffee before morning classes."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "In an argumentative essay, what is a 'rebuttal' (or refutation)?",
+  "variantlar": [
+   "A copy of the assignment prompt",
+   "A list of synonyms for the title",
+   "A greeting at the end of a letter",
+   "A response explaining why a counterargument is weak or flawed"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is 'revising' during the writing process?",
+  "variantlar": [
+   "Improving organization, clarity, ideas, and paragraph development",
+   "Checking only for spelling typos at the very end",
+   "Deleting your file without saving",
+   "Changing margins from 1 inch to 0.1 inch"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "What is 'proofreading' (or editing) in the final stage of writing?",
+  "variantlar": [
+   "Brainstorming your initial topic ideas",
+   "Checking grammar, punctuation, spelling, and formatting accuracy",
+   "Choosing your research question for the first time",
+   "Writing a brand-new unrelated essay"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Why is avoiding 'plagiarism' essential in academic writing?",
+  "variantlar": [
+   "It makes essays shorter to grade",
+   "It eliminates the need to read sources",
+   "It upholds academic honesty and gives proper credit to original authors",
+   "It allows copying whole articles freely"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which option shows proper 'citation' awareness when using a source's idea?",
+  "variantlar": [
+   "Pretending the idea came from nowhere",
+   "Changing a few words and claiming it is solely yours",
+   "Leaving out all references intentionally",
+   "Crediting the original author and year/source according to the required style"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is an 'outline' used for before drafting an essay?",
+  "variantlar": [
+   "Planning the structure, main points, and supporting details in logical order",
+   "Replacing the final essay completely",
+   "Testing computer audio speakers",
+   "Counting how many vowels are in the prompt"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "In formal academic writing, which style is generally preferred over slang?",
+  "variantlar": [
+   "Text-message abbreviations like 'u' and 'idk'",
+   "Clear, precise, standard academic register",
+   "Heavy street slang",
+   "Excessive exclamation marks!!!"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What does 'audience awareness' mean for a writer?",
+  "variantlar": [
+   "Writing only for yourself in secret code",
+   "Using the hardest words possible regardless of clarity",
+   "Adapting tone, vocabulary, and explanation level to the intended readers",
+   "Ignoring who will read the text"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which sentence best links two contrasting ideas smoothly?",
+  "variantlar": [
+   "Online courses offer flexibility many learners value face-to-face feedback.",
+   "Online courses offer flexibility. And so.",
+   "Flexibility online courses feedback value.",
+   "Although online courses offer flexibility, many learners value face-to-face feedback."
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Choose the grammatically correct sentence:",
+  "variantlar": [
+   "Not only did she summarize the article, but she also evaluated its evidence.",
+   "Not only she did summarize the article, but she evaluated its evidence.",
+   "Not only she summarized the article, but also she evaluate its evidence.",
+   "Not only did she summarizes the article, but she also evaluating."
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Identify the 'comma splice' in the options below:",
+  "variantlar": [
+   "Because reading builds vocabulary, writing reinforces grammar.",
+   "Reading builds vocabulary, writing reinforces grammar.",
+   "Reading builds vocabulary; writing reinforces grammar.",
+   "Reading builds vocabulary, and writing reinforces grammar."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What is a 'sentence fragment'?",
+  "variantlar": [
+   "A sentence that contains a dependent clause and an independent clause",
+   "A compound sentence joined by 'but'",
+   "An incomplete grammatical unit punctuated as a complete sentence",
+   "A paragraph with three sentences"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which option is a 'complete sentence' rather than a fragment?",
+  "variantlar": [
+   "Because the survey data was incomplete.",
+   "Although many students preferred morning workshops.",
+   "Having finished the first draft of the essay.",
+   "Because the survey data was incomplete, the team delayed the report."
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Choose the sentence with 'parallel structure':",
+  "variantlar": [
+   "Effective readers preview headings, annotate key terms, and summarize main points.",
+   "Effective readers preview headings, annotating key terms, and summary of main points.",
+   "Effective readers preview headings, to annotate key terms, and summarized main points.",
+   "Effective readers previewing headings, annotate key terms, and to summarize."
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Select the correct relative pronoun to complete the non-defining clause: 'Academic writing, ______ requires evidence, takes practice.'",
+  "variantlar": [
+   "what",
+   "which",
+   "whom",
+   "whose"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which sentence uses the 'passive voice' appropriately for an objective report?",
+  "variantlar": [
+   "Somebody gave out three hundred papers to kids.",
+   "We handed out papers, you know.",
+   "Three hundred questionnaires were distributed to first-year students.",
+   "Papers was give to student."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Choose the correct form: 'Each of the proposed solutions ______ advantages and drawbacks.'",
+  "variantlar": [
+   "have",
+   "are having",
+   "were",
+   "has"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Which option correctly uses a 'conditional' sentence for a realistic future outcome?",
+  "variantlar": [
+   "If students review their drafts carefully, they will catch fewer errors.",
+   "If students will review their drafts carefully, they caught fewer errors.",
+   "If students reviewing drafts carefully, they will catching errors.",
+   "If students reviewed drafts carefully yesterday, they will catch errors."
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Identify the correct 'modal verb' for logical deduction in the present: 'She has read all five sources; she ______ know the topic well.'",
+  "variantlar": [
+   "mustn't to",
+   "must",
+   "can't to",
+   "will to"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which sentence correctly uses 'despite'?",
+  "variantlar": [
+   "Despite of the heavy rain, the seminar continued on schedule.",
+   "Despite the rain was heavy, the seminar continued.",
+   "Despite the heavy rain, the seminar continued on schedule.",
+   "Despite to rain heavily, the seminar continued."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Choose the correct preposition: 'The conclusion is based ______ empirical findings.'",
+  "variantlar": [
+   "at",
+   "into",
+   "with to",
+   "on"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Which sentence shows correct 'subject-verb agreement' with a collective/complex subject?",
+  "variantlar": [
+   "The number of students enrolling in elective courses has increased.",
+   "The number of students enrolling in elective courses have increased.",
+   "A number of student enrolling in elective courses is increased.",
+   "The number of student enrolling in elective courses were increased."
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Select the correct 'comparative' structure:",
+  "variantlar": [
+   "Digital archives are often more accessible as printed volumes.",
+   "Digital archives are often more accessible than printed volumes.",
+   "Digital archives are often most accessible than printed volumes.",
+   "Digital archives are often more accessible from printed volumes."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which sentence avoids a 'dangling modifier'?",
+  "variantlar": [
+   "Having reviewed the feedback, the introduction was revised.",
+   "Running to class, the book fell into a puddle.",
+   "Having reviewed the feedback, the writer revised the introduction.",
+   "After reading the chapter, the summary seemed easy."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Choose the correct word pair: 'Too much screen time can ______ concentration, and that ______ is well documented.'",
+  "variantlar": [
+   "effect / affect",
+   "affect / affect",
+   "effect / effect",
+   "affect / effect"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Which sentence uses 'gerunds' correctly as subjects?",
+  "variantlar": [
+   "Annotating texts and outlining essays improve comprehension.",
+   "Annotate texts and outline essays improve comprehension.",
+   "To annotating texts and outlining essays improve comprehension.",
+   "Annotated texts and outline essays improve comprehension."
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Choose the correct 'present perfect' form in context: 'The researchers ______ several revisions to the rubric this term.'",
+  "variantlar": [
+   "has make",
+   "have made",
+   "are make",
+   "was made"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Which sentence uses a 'colon' correctly?",
+  "variantlar": [
+   "A strong paragraph needs: a topic sentence, supporting details, and a clear link.",
+   "A strong paragraph: needs a topic sentence.",
+   "A strong paragraph needs three elements: a topic sentence, supporting details, and a clear link.",
+   "A strong: paragraph needs three elements."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which sentence uses a 'semicolon' correctly to join two closely related independent clauses?",
+  "variantlar": [
+   "The first draft was disorganized; because the revision clarified.",
+   "The first draft; was disorganized the revision clarified.",
+   "The first draft was disorganized; and.",
+   "The first draft was disorganized; the revision clarified the argument."
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What is an 'abstract' or 'executive summary' in a reading text?",
+  "variantlar": [
+   "A brief overview of the main purpose, methods, findings, and conclusions",
+   "A full-length novel chapter",
+   "An alphabetical list of every verb used",
+   "A blank cover page"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "In a 'compare-and-contrast' paragraph, what are you examining?",
+  "variantlar": [
+   "Only the birthdates of authors",
+   "Similarities and differences between two or more subjects",
+   "How to fix a broken printer",
+   "The number of pages in a dictionary"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What is a 'definition paragraph' mainly designed to do?",
+  "variantlar": [
+   "Tell a funny bedtime story",
+   "Argue that all dictionaries are wrong",
+   "Explain the meaning, scope, and distinguishing features of a concept or term",
+   "List phone numbers in a directory"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "When reading a 'graph or chart' alongside an article, what should you check first?",
+  "variantlar": [
+   "Only the background color of the image",
+   "Whether the chart has a rhyme scheme",
+   "The author's shoe size",
+   "The title, axis labels, units of measurement, and legend"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What does 'synthesizing' sources mean when writing a research-informed paragraph?",
+  "variantlar": [
+   "Connecting and integrating ideas from multiple sources to support your point",
+   "Listing quotes one after another without comment",
+   "Ignoring all sources except one word",
+   "Writing everything in all caps"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which phrase best signals an 'example' in a reading or writing text?",
+  "variantlar": [
+   "In conclusion",
+   "For instance",
+   "On the contrary",
+   "Therefore"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Why is 'clarity' valued over overly ornate vocabulary in intermediate academic writing?",
+  "variantlar": [
+   "Simple words are always easier to spell in every language",
+   "Readers prefer not understanding the main point",
+   "Clear language communicates complex ideas accurately without confusing the reader",
+   "Complex words are banned in all essays"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What is a 'counterclaim' followed by a 'refutation' in an argumentative essay?",
+  "variantlar": [
+   "Repeating the introduction at the end of paragraph one",
+   "Asking the reader to write the conclusion",
+   "Removing all transition words",
+   "Stating an opposing view and then presenting evidence why it is less convincing"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "In reading comprehension, what does 'the author implies' mean?",
+  "variantlar": [
+   "The author suggests an idea indirectly through clues rather than stating it outright",
+   "The author prints the answer in bold red letters",
+   "The author copies a dictionary entry",
+   "The author disagrees with the reader"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which strategy helps you understand a long, complex sentence in a reading passage?",
+  "variantlar": [
+   "Skipping the entire paragraph immediately",
+   "Breaking it into clauses and identifying the main subject and verb",
+   "Reading every word backward from last to first",
+   "Covering the screen with your hand"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What is 'peer review' in a writing class?",
+  "variantlar": [
+   "A teacher grading a final exam in private",
+   "A dictionary definition of a verb",
+   "Classmates reading and giving constructive feedback on each other's drafts",
+   "A type of punctuation mark"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Which comment is most 'constructive' during peer review of an essay draft?",
+  "variantlar": [
+   "This paragraph is bad and you should feel bad.",
+   "I didn't read it because it had commas.",
+   "Change everything to look like a poem.",
+   "Your second body paragraph has a strong example, but the topic sentence could state the main point more clearly."
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "What does 'evaluating a source's credibility' involve when reading or researching?",
+  "variantlar": [
+   "Checking the author's expertise, publication date, evidence, and potential bias",
+   "Checking only if the webpage has flashing banners",
+   "Counting how many adjectives appear on page one",
+   "Assuming every social media post is a peer-reviewed study"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "In a 'problem-solution' essay, what are the two core components?",
+  "variantlar": [
+   "Writing a biography and a movie review",
+   "Identifying a problem and proposing practical, reasoned solutions",
+   "Listing synonyms and antonyms",
+   "Giving a weather forecast for two cities"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Why do writers use 'signposting' (such as 'First,' 'A second factor is,' 'In summary')?",
+  "variantlar": [
+   "To confuse readers about where the essay is going",
+   "To replace all nouns in the essay",
+   "To guide readers smoothly through the structure and progression of ideas",
+   "To make paragraphs shorter than one word"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "What does 'word choice' (or diction) refer to in writing?",
+  "variantlar": [
+   "Choosing the font family in a word processor",
+   "Setting the page margins",
+   "Inserting page numbers",
+   "Selecting exact, appropriate words to fit meaning, tone, and audience"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "If a reading text 'refutes' a hypothesis, it:",
+  "variantlar": [
+   "Shows evidence that the hypothesis is false or unsupported",
+   "Confirms the hypothesis with 100% certainty",
+   "Translates the hypothesis into another language",
+   "Ignores the hypothesis completely"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Which sentence is most appropriate for a 'topic sentence' in a cause-and-effect paragraph?",
+  "variantlar": [
+   "Sleep is a word with five letters.",
+   "Frequent sleep deprivation negatively affects students' memory and classroom focus.",
+   "Many libraries have quiet study rooms.",
+   "English has twenty-six letters in its alphabet."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "What is the main benefit of keeping a 'reading journal' or taking structured notes?",
+  "variantlar": [
+   "It replaces the need to think about what you read",
+   "It automatically writes your final exam for you",
+   "It helps you retain key ideas, track vocabulary, and form critical responses",
+   "It shortens the length of the book"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "When writing a summary of a reading passage, what should you avoid?",
+  "variantlar": [
+   "Stating the author's main point concisely",
+   "Using your own words to condense key ideas",
+   "Maintaining accuracy to the original text",
+   "Adding your own personal opinions or minor trivial details not central to the text"
+  ],
+  "javob": 3
+ }
+]

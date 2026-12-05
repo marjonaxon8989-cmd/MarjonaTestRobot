@@ -1,0 +1,982 @@
+[
+ {
+  "savol": "Выберите правильный вариант.",
+  "variantlar": [
+   "Ихний дом",
+   "Евонный дом",
+   "Их дом",
+   "Иховой дом"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какое слово соответствует литературной норме?",
+  "variantlar": [
+   "Ложить",
+   "Класть",
+   "Покласть",
+   "Ложиться"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Где правильно поставлено ударение?",
+  "variantlar": [
+   "звОнит",
+   "звонИт",
+   "звонитА",
+   "звОнящий"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Укажите правильное ударение.",
+  "variantlar": [
+   "катАлог",
+   "кАталог",
+   "каталОг",
+   "каталогА"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какое слово является синонимом слова «смелый»?",
+  "variantlar": [
+   "Робкий",
+   "Храбрый",
+   "Ленивый",
+   "Медленный"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая фраза является наиболее вежливой?",
+  "variantlar": [
+   "Дай ручку.",
+   "Передай ручку.",
+   "Будьте добры, передайте, пожалуйста, ручку.",
+   "Ну-ка дай ручку."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Что означает фразеологизм «бить баклуши»?",
+  "variantlar": [
+   "Работать",
+   "Учиться",
+   "Бездельничать",
+   "Помогать"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какой стиль речи используется в научных статьях?",
+  "variantlar": [
+   "Разговорный",
+   "Художественный",
+   "Научный",
+   "Публицистический"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Найдите речевую ошибку.",
+  "variantlar": [
+   "Новый учебник",
+   "Свободная вакансия",
+   "Хорошая погода",
+   "Интересный рассказ"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Что изучает культура речи?",
+  "variantlar": [
+   "Правильное и уместное использование языка",
+   "Историю литературы",
+   "Иностранные языки",
+   "Географию"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Что такое речевой этикет?",
+  "variantlar": [
+   "Совокупность правил вежливого речевого общения",
+   "Правила орфографии",
+   "Наука о звуках речи",
+   "Правила постановки ударения"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Какое приветствие уместно в официальной обстановке?",
+  "variantlar": [
+   "Привет!",
+   "Здорово!",
+   "Добрый день!",
+   "Пока!"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какая фраза является наиболее вежливой просьбой?",
+  "variantlar": [
+   "Дай ручку.",
+   "Передай ручку.",
+   "Будьте добры, передайте, пожалуйста, ручку.",
+   "Эй, дай ручку."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какое выражение используется для благодарности?",
+  "variantlar": [
+   "Извините.",
+   "Благодарю вас за помощь.",
+   "До свидания.",
+   "Доброе утро."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Как правильно извиниться в официальной ситуации?",
+  "variantlar": [
+   "Ну извини.",
+   "Прошу прощения за доставленные неудобства.",
+   "Ладно.",
+   "Ничего страшного."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какое обращение считается наиболее вежливым?",
+  "variantlar": [
+   "Эй, ты!",
+   "Слышь!",
+   "Уважаемый Иван Петрович!",
+   "Друг!"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Как правильно завершить официальное письмо?",
+  "variantlar": [
+   "Пока!",
+   "До связи!",
+   "С уважением,",
+   "Увидимся!"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какая из перечисленных фраз подходит для знакомства?",
+  "variantlar": [
+   "До свидания!",
+   "Очень приятно познакомиться.",
+   "Всего доброго!",
+   "Благодарю вас."
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Что является основной целью речевого этикета?",
+  "variantlar": [
+   "Сделать речь длиннее",
+   "Обеспечить вежливое и уважительное общение",
+   "Использовать больше иностранных слов",
+   "Усложнить речь"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какое правило речевого этикета необходимо соблюдать при общении?",
+  "variantlar": [
+   "Перебивать собеседника",
+   "Использовать грубые выражения",
+   "Учитывать ситуацию общения и проявлять уважение к собеседнику",
+   "Говорить только о себе"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Что изучает фонетика?",
+  "variantlar": [
+   "Состав слова",
+   "Звуки речи",
+   "Части речи",
+   "Предложения"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Что является основной единицей фонетики?",
+  "variantlar": [
+   "Звук",
+   "Слог",
+   "Морфема",
+   "Предложение"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "На какие группы делятся звуки речи?",
+  "variantlar": [
+   "Главные и второстепенные",
+   "Твёрдые и мягкие",
+   "Гласные и согласные",
+   "Простые и сложные"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Что обозначает ударение?",
+  "variantlar": [
+   "Последнюю букву слова",
+   "Первый звук слова",
+   "Деление слова на части",
+   "Выделение одного слога голосом"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Какой звук является гласным?",
+  "variantlar": [
+   "[м]",
+   "[а]",
+   "[к]",
+   "[т]"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "В каком слове букв больше, чем звуков?",
+  "variantlar": [
+   "Дом",
+   "Лес",
+   "Конь",
+   "Сад"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Сколько гласных звуков в русском языке?",
+  "variantlar": [
+   "6",
+   "10",
+   "21",
+   "33"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Какая буква может обозначать два звука в начале слова?",
+  "variantlar": [
+   "Ы",
+   "Ь",
+   "Ъ",
+   "Ё"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Что обозначают буквы на письме?",
+  "variantlar": [
+   "Предложения",
+   "Звуки речи",
+   "Слоги",
+   "Абзацы"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Как называется раздел языкознания, изучающий звуки речи?",
+  "variantlar": [
+   "Лексикология",
+   "Морфология",
+   "Синтаксис",
+   "Фонетика"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Что изучает словообразование?",
+  "variantlar": [
+   "Звуки речи",
+   "Способы образования новых слов",
+   "Части речи",
+   "Предложения"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая часть слова является общей для однокоренных слов?",
+  "variantlar": [
+   "Корень",
+   "Приставка",
+   "Суффикс",
+   "Окончание"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Как называется способ образования слова с помощью приставки?",
+  "variantlar": [
+   "Суффиксальный",
+   "Приставочный",
+   "Бессуффиксный",
+   "Сложение"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Как образовано слово «лесник»?",
+  "variantlar": [
+   "Приставочным способом",
+   "Бессуффиксным способом",
+   "Суффиксальным способом",
+   "Сложением"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какие слова являются однокоренными?",
+  "variantlar": [
+   "Лес, лесной, лесник",
+   "Дом, окно, крыша",
+   "Река, море, озеро",
+   "Стол, стул, шкаф"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Как образовано слово «подводный»?",
+  "variantlar": [
+   "Суффиксальным способом",
+   "Бессуффиксным способом",
+   "Приставочно-суффиксальным способом",
+   "Сложением"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какая часть слова служит для образования новых слов?",
+  "variantlar": [
+   "Окончание",
+   "Суффикс",
+   "Основа",
+   "Ударение"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Как называется способ образования слова «самолёт»?",
+  "variantlar": [
+   "Приставочный",
+   "Суффиксальный",
+   "Бессуффиксный",
+   "Сложение основ"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Укажите слово, образованное приставочным способом.",
+  "variantlar": [
+   "Переписать",
+   "Учитель",
+   "Лесник",
+   "Лётчик"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Для чего необходимо изучать словообразование?",
+  "variantlar": [
+   "Чтобы правильно ставить ударение",
+   "Чтобы различать части речи",
+   "Чтобы понимать образование слов и правильно их употреблять",
+   "Чтобы определять количество звуков"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Что такое языковая норма?",
+  "variantlar": [
+   "Случайное употребление слов",
+   "Общепринятые правила использования языка",
+   "Новые слова в языке",
+   "Только правила написания слов"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая наука изучает правильное произношение звуков и слов?",
+  "variantlar": [
+   "Лексикология",
+   "Орфоэпия",
+   "Морфология",
+   "Синтаксис"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какой тип нормы регулирует правильное написание слов?",
+  "variantlar": [
+   "Лексическая",
+   "Орфографическая",
+   "Орфоэпическая",
+   "Стилистическая"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая норма связана с правильным употреблением слов и их значений?",
+  "variantlar": [
+   "Лексическая",
+   "Грамматическая",
+   "Орфографическая",
+   "Пунктуационная"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Выберите правильный вариант.",
+  "variantlar": [
+   "Ихний дом",
+   "Их дом",
+   "Ихова дом",
+   "Ихний дома"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая норма регулирует построение словосочетаний и предложений?",
+  "variantlar": [
+   "Орфоэпическая",
+   "Лексическая",
+   "Грамматическая",
+   "Орфографическая"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Выберите слово с правильным ударением.",
+  "variantlar": [
+   "звОнит",
+   "звонИт",
+   "звонИть",
+   "звОнила"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Какая языковая норма связана с постановкой знаков препинания?",
+  "variantlar": [
+   "Лексическая",
+   "Орфоэпическая",
+   "Пунктуационная",
+   "Словообразовательная"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Какое предложение соответствует языковой норме?",
+  "variantlar": [
+   "Мы ложим книгу на стол.",
+   "Я одел пальто.",
+   "Мы кладём книгу на стол.",
+   "Ихний дом большой."
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘zbek tili qaysi tillar oilasiga kiradi?",
+  "variantlar": [
+   "Hind-yevropa tillari oilasining eron turkumiga",
+   "Oltoy tillar oilasining turkiy turkumiga",
+   "Hind-yevropa tillari oilasining slavyan tillari turkumiga",
+   "Oltoy tillar oilasining eron turkumiga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "“Devonu lug‘atit turk” asarining muallifi kim?",
+  "variantlar": [
+   "Yusuf Xos Hojib",
+   "Mahmud Qoshg‘ariy",
+   "Ahmad Yugnakiy",
+   "Alisher Navoiy"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Yozuv -",
+  "variantlar": [
+   "muayyan bir tildа qabul etilgan va kishilar o’rtasidagi muloqotga xizmat qiladigan yozma belgilar yoki tasvirlar tizimi.",
+   "insoniyat erishgan eng buyuk va muhim yutuqlardan biri",
+   "kishilik jamiyati  madaniy taraqqiyotining ibtidosi",
+   "bashariyatning uzoq va murakkab tadrijiy takomili jarayonidagi eng asosiy omillaridan biri"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Turkiy o‘zbek tilning rivоjidа kimning hissаsi kаttа?",
+  "variantlar": [
+   "Аmir Tеmur",
+   "Аlishеr Nаvоiy",
+   "Аhmаd Yassаviy",
+   "Zаhiriddin Muhаmmаd Bоbur"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qonun matnlari, farmonlar, buyruq va shartnoma kabi ish qog‘ozlari qaysi uslubda yoziladi?",
+  "variantlar": [
+   "Rasmiy uslub",
+   "Ilmiy uslub",
+   "So‘zlashuv uslubi",
+   "Publitsistik uslub"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Kirill alifbosiga qachondan o’tilgan?",
+  "variantlar": [
+   "1940-yil",
+   "1945-yil",
+   "1942-yil",
+   "1946-yil"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Kirill yozuviga asoslangan imlo qoidalari  nechanchi yilda tasdiqlangan?",
+  "variantlar": [
+   "1956-yil 4-aprel",
+   "1940-yil 5-8 may",
+   "1940-yil 4-iyul",
+   "1939-yil 18-noyabr"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "“O‘zbek tilining asosiy imlo qoidalari” qachon tasdiqlangan?",
+  "variantlar": [
+   "1995-yil 24-avgust",
+   "1956-yil 4-aprel",
+   "1995-yil 6-may",
+   "1993-yil 2-sentabr"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Kirill yozuviga asoslangan o‘zbek alifbosida harflar miqdori?",
+  "variantlar": [
+   "35 harf (undan 2tadiakritik harf: ъ, ь)",
+   "29 harf, 1 tutuq belgisi: ‘",
+   "23 harf, 3ta harfiy birikma",
+   "6 unli, 23  undosh"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "“O‘zbek tilining asosiy imlo qoidalari” necha bo‘lim va qoidalardan iborat?",
+  "variantlar": [
+   "7 bo‘lim, 82qoida",
+   "5 bo‘lim, 72qoida",
+   "6 bolim, 128 qoida",
+   "6 bo‘lim, 33 qoida"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Quyosh qiyomdan og‘ib mag‘ribga yonboshlagan, soyalar ancha cho‘zilib qolgan, fursatda Pahlavon poytaxtdagi eng xushmanzara Dayrbek mahallasiga kirib bordi. Ushbu gap qaysi uslubga xos?",
+  "variantlar": [
+   "Rasmiy uslubga",
+   "Badiiy uslubga",
+   "So‘zlashuv uslubiga",
+   "Publitsistik uslubga"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Annotatsiya qaysi tildan olingan va qanday ma’noni anglatadi?",
+  "variantlar": [
+   "Yunoncha, o‘xshashlik",
+   "Lotincha izoh, sharh",
+   "Yunoncha ishora",
+   "Lotincha qismlarga ajratish"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Har kim bilim olish huquqiga ega. Ushbu gap qaysi uslubga xos?",
+  "variantlar": [
+   "Rasmiy-idoraviy uslubga",
+   "Badiiy uslubga",
+   "So‘zlashuv uslubiga",
+   "Publitsistik uslubga"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘zbеkistоn Rеspublikаsi BMTgа qаchоn а’zо bo‘ldi?",
+  "variantlar": [
+   "1992-yil 2-mаrtdа",
+   "1991-yil 2-mаrtdа",
+   "1992-yil 2-mаydа",
+   "1993-yil 5-mаydа"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "A’lo, Ra’no kabi so‘zlarda tutuq belgisi unlidan keyin kelib, qanday vazifani bajaradi?",
+  "variantlar": [
+   "So‘z ma’nosini farqlash uchun",
+   "Unlini undoshdan ajratib talaffuz etish uchun",
+   "Unli tovushni cho‘ziqroq talaffuz qilish uchun",
+   "Ma’no farqlash uchun"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "San’at, in’om  singari so‘zlarda tutuq belgisi unlidan oldin qo’yiladi va qanday vasifani bajaradi?",
+  "variantlar": [
+   "Unlini undoshdan ajratib talaffuz etish uchun",
+   "So‘z ma’nosini farqlash uchun",
+   "Ma’no farqlash uchun",
+   "Unli tovushni cho‘ziqroq talaffuz qilish uchun"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Quyidagi qaysi so‘z rasmiy uslubga xos?",
+  "variantlar": [
+   "bajarilsin",
+   "qo’ng’ir",
+   "rang-barang",
+   "uyma-uy"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Tartib sonlar arab raqamlari bilan yozilsa...",
+  "variantlar": [
+   "tire qo’yiladi",
+   "ayrim hollarda chiziqcha ishlatiladi",
+   "-nchi qo’shimchasi o’rniga  chiziqcha (-) qo’yiladi",
+   "hech qanday belgi ishlatilmaydi"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Qaysi qatorda  arizada ko’p takrorlanadigan fe’l qo’llangan?",
+  "variantlar": [
+   "eslataman",
+   "so’rayman",
+   "qolaman",
+   "boraman"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qaysi qatordagi birlik tarjimayi holda doimiy ishlatiladi?",
+  "variantlar": [
+   "diagramma",
+   "tug’ilganman",
+   "dengiz",
+   "matbaa"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qaysi so‘z noto’g’ri yozilgan?",
+  "variantlar": [
+   "qiymataxta, muzyorar",
+   "hoyhoylamoq, ravona",
+   "umirbod, istedod",
+   "zo`riqmoq, bir yoqlama"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Davlatlar, davlat oliy tashkilotlari va mansablarning, xalqaro tashkilotlarning nomlari bir necha so`zdan iborat bo`lsa, mazkur so`zlar qay tarzda yoziladi?",
+  "variantlar": [
+   "bir-biriga qoshib  va bosh harf  bilan",
+   "bir-biridan ajratib va bosh harf  bilan",
+   "bir-biridan ajratilib va birinchi so`zi bosh harf bilan, qolganlari kichik harf bilan",
+   "bir-biridan ajratilib va birinchi so`zi kichik harf ,qolganlari bosh harf bilan"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Qaysi so‘zlarda tutuq belgisi qo’yilishi kerak?",
+  "variantlar": [
+   "maqul, tarif",
+   "aerobus,taasuuf",
+   "saodat, alvon",
+   "albom, palto"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Qaysi so‘zlar hujjat matnlarida qo’llanmaydi?",
+  "variantlar": [
+   "oraz",
+   "qaror",
+   "farmon",
+   "imzo"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "”Buyuraman” so’zidan keyin qanday tinish belgisi ishlatiladi?",
+  "variantlar": [
+   "nuqta",
+   "ikki nuqta",
+   "undov",
+   "tire"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Ikkinchi bo’g’unida u unli yozilishi mumkin bo‘lgan so‘z javoblarning qaysi birida berilgan?",
+  "variantlar": [
+   "mushk…l",
+   "muq…m",
+   "mujr…m",
+   "mur…d"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "To’g’ri yozish me’yorlarini o’rganuvchi tilshunoslik bo‘limi?",
+  "variantlar": [
+   "Orfoepiya",
+   "Orfografiya",
+   "Etimologiya",
+   "Ekstrolinvistika"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Gapning qismlari qavsli raqam yoki qavsli harf qo’yib sanalsa, bunday qismlar ......  yoziladi?",
+  "variantlar": [
+   "kichik harf bilan yoziladi",
+   "chiziqcha bilan yoziladi",
+   "ajratib yoziladi",
+   "bosh harf bilan yoziladi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Qaysi qatorda bo’g’iz undoshi to’g’ri qo’llangan?",
+  "variantlar": [
+   "Vazirlar Mahkamasi",
+   "baht",
+   "hunuk",
+   "harajat"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Qaysi so‘z qo’shib yoziladi?",
+  "variantlar": [
+   "qay kuni",
+   "osma ko’prik",
+   "temir eshik",
+   "bir kuni"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Ikkinchi bo’g’inida i yoziladigan so‘zni toping?",
+  "variantlar": [
+   "Muqumiy",
+   "Sovun",
+   "Tuxum",
+   "Uzum"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Ishga kirishda aksariyat ishxonalarda qanday hujjat so’raladi?",
+  "variantlar": [
+   "kafolat xati",
+   "tilxat",
+   "ishonch qog’ozi",
+   "rezyume"
+  ],
+  "javob": 3
+ },
+ {
+  "savol": "Qaysi so‘zda tutuq belgisi noto’g’ri qo’yilgan?",
+  "variantlar": [
+   "ma’sum",
+   "ma’sul",
+   "ma’qul",
+   "ma’mur"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "To’g’ri yozilgan so‘zni toping?",
+  "variantlar": [
+   "baxor",
+   "adabyot",
+   "abituriyent",
+   "kinotiatr"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Og’zaki nutqning eng kichik, boshqa mayda bo‘lakka bo‘linmaydigan qismini toping?",
+  "variantlar": [
+   "tovush",
+   "asos",
+   "so‘z",
+   "qo’shimcha"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Nuqtalar o’rniga h yoziladigan so‘zlarni toping?",
+  "variantlar": [
+   "xatti-…arakat",
+   "…ohlamoq",
+   "ru…sat",
+   "…ato"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Narsani joyga nisbat berishini bildiruvchi qo’shma otni toping?",
+  "variantlar": [
+   "tog’olcha",
+   "qizilishton",
+   "kirsovun",
+   "tokqaychi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Berilgan so‘zlardan qaysi biri qo’shib yoziladi?",
+  "variantlar": [
+   "dardi bedavo",
+   "bug’doy rang",
+   "tim qora",
+   "temir eshik"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Lotin yozuviga asoslangan yangi yozuvga ko’ra qaysi so‘zda tutuq belgisi qo’yilmaydi?",
+  "variantlar": [
+   "mo’jiza",
+   "jur’at",
+   "ma’zur",
+   "ta’qib"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Mu...bir, ...abar, ta...ta, ...ijolat so‘zlarida hosil bo‘lish o’rniga ko’ra qanday tovush mavjud?",
+  "variantlar": [
+   "chuqur til orqa undoshi",
+   "bo’g’iz undoshi",
+   "til orqa undoshi",
+   "til oldi"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Qоnunni tushunish, bilish, hаyоtgа tаtbiq еtish, ijrоsini tа’minlаsh, hаr bir shахsning, fuqаrоning ijtimоiy hаyоtdа fаоl ishtirоki vа bundаy fаоllikni bоshqаlаrdаn hаm tаlаb qilish jаrаyоni",
+  "variantlar": [
+   "huquqiy mаdаniyat",
+   "ongli mаdаniyat",
+   "yuksak ma’naviyat",
+   "ilm-ma’rifat"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "Publitsistik uslubga xos janrlar qatorini toping.",
+  "variantlar": [
+   "drama, tragediya, komediya",
+   "topishmoq, ruboiy, chiston",
+   "felyeton va pamfletlar, murojaatnomalar",
+   "vasiyatnoma, shartnoma, ma’lumotnoma"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Fan, texnika va ishlab chiqarish bilan bog‘liq bo‘lgan vazifaviy uslub qanday uslub?",
+  "variantlar": [
+   "so‘zlashuv uslub",
+   "rasmiy uslub",
+   "ilmiy uslub",
+   "publitsistik uslub"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "O‘zbek tilida nechta nutq uslubi mavjud?",
+  "variantlar": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "javob": 0
+ },
+ {
+  "savol": "O‘zbek adabiy tilining qanday shakllari mavjud?",
+  "variantlar": [
+   "tashqi va ichki",
+   "og’zaki va yozma",
+   "umumiy va xususiy",
+   "qarluq va qipchoq"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "Keyingi yillarda havoga chiqarilayotgan va suvga oqizilayotgan chiqindilar miqdori keskin kamaydi. Ushbu gap qaysi uslubga xos?",
+  "variantlar": [
+   "ilmiy",
+   "rasmiy",
+   "publitsistik",
+   "badiiy"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Quyidagi gap qaysi uslubga tegishli? Quyosh g‘uborsiz ko‘kda porlar edi",
+  "variantlar": [
+   "publitsistik",
+   "badiiy",
+   "so‘zlashuv",
+   "rasmiy"
+  ],
+  "javob": 1
+ },
+ {
+  "savol": "So‘zlаshuv uslubining o‘zigа хоs xususiyalаri berilgan qatorni toping.",
+  "variantlar": [
+   "qoliplanganlik",
+   "dalillanganlik",
+   "ta’sirchanlik",
+   "cho‘ziqlik"
+  ],
+  "javob": 2
+ },
+ {
+  "savol": "Har kim bilim olish huquqiga ega. Ushbu gap qaysi uslubga xos?",
+  "variantlar": [
+   "Rasmiy-idoraviy uslubga",
+   "Badiiy uslubga",
+   "So‘zlashuv uslubiga",
+   "Publitsistik uslubga"
+  ],
+  "javob": 0
+ }
+]
